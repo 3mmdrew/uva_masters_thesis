@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+# Data & regenerated outputs
+data/raw/
+data/runs/
+results/loops.csv

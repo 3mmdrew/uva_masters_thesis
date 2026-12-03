@@ -1,0 +1,148 @@
+{
+  "id": "social_norms",
+  "document": {
+    "citation": "Crielaard et al. (2020), Obesity Reviews 21(9):e13044",
+    "doi": "10.1111/obr.13044",
+    "license": "CC BY 4.0"
+  },
+  "reference": {
+    "origin": "Machine-readable transcription by C. Hourican, supplied by the host company",
+    "status": "corrected against the source paper; see corrections",
+    "original_link_rows": 12
+  },
+  "variables": [
+    {
+      "label": "Individual Ideal BMI",
+      "definition": "The BMI that an individual perceives as ideal for themselves."
+    },
+    {
+      "label": "Physical Activity Level",
+      "definition": "A factor representing the ratio of TDEE to BMR, indicating the level of physical activity."
+    },
+    {
+      "label": "Norm BMI",
+      "definition": "The median BMI within a sociocultural group, reflecting the group's perception of a \"normal\" body weight"
+    },
+    {
+      "label": "Basal Metabolic Rate",
+      "definition": "The rate at which the body expends energy at rest to maintain vital functions"
+    },
+    {
+      "label": "Healthy BMI",
+      "definition": "A benchmark BMI value considered healthy, set at 22.5 kg/m² in the mode"
+    },
+    {
+      "label": "Socio-cultural Ideal BMI",
+      "definition": "The BMI value culturally regarded as ideal within a specific group."
+    },
+    {
+      "label": "Total Daily Energy Intake (TDEI)",
+      "definition": "The total amount of energy consumed daily through food and beverages"
+    },
+    {
+      "label": "Total Daily Energy Expenditure (TDEE)",
+      "definition": "The total amount of energy expended daily, encompassing basal metabolic rate and physical activity"
+    },
+    {
+      "label": "Body Mass Index (BMI)",
+      "definition": "Calculated from weight and height, representing an individual's body fat based on weight in relation to height"
+    },
+    {
+      "label": "Group-level BMI",
+      "definition": null
+    }
+  ],
+  "links": [
+    {
+      "source": "Group-level BMI",
+      "target": "Norm BMI",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Socio-cultural Ideal BMI",
+      "target": "Norm BMI",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Norm BMI",
+      "target": "Individual Ideal BMI",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Healthy BMI",
+      "target": "Individual Ideal BMI",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Individual Ideal BMI",
+      "target": "Total Daily Energy Intake (TDEI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Total Daily Energy Intake (TDEI)",
+      "target": "Body Mass Index (BMI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Individual Ideal BMI",
+      "target": "Physical Activity Level",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Physical Activity Level",
+      "target": "Total Daily Energy Expenditure (TDEE)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Total Daily Energy Expenditure (TDEE)",
+      "target": "Body Mass Index (BMI)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Body Mass Index (BMI)",
+      "target": "Basal Metabolic Rate",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Basal Metabolic Rate",
+      "target": "Total Daily Energy Expenditure (TDEE)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Body Mass Index (BMI)",
+      "target": "Group-level BMI",
+      "polarity": "+",
+      "evidence": null
+    }
+  ],
+  "corrections": [
+    {
+      "action": "remove",
+      "source": "Body Mass Index (BMI)",
+      "target": "Individual Ideal BMI",
+      "reason": "Not in the paper. Crielaard et al. 2020 §2.1 states CL1 as BMI -> group-level BMI; the transcription routes BMI to individual ideal BMI instead, which shortens loops R1 and R2 and bypasses the norm.",
+      "evidence": "'The CLD shows that an increase in individual BMI increases group-level BMI (CL1)' (§2.1); Fig. 1 shows CL1 as BMI -> group-level BMI (+)",
+      "confidence": "text+figure"
+    },
+    {
+      "action": "add",
+      "source": "Body Mass Index (BMI)",
+      "target": "Group-level BMI",
+      "polarity": "+",
+      "reason": "Link CL1 of the paper, missing from the transcription.",
+      "evidence": "'an increase in individual BMI increases group-level BMI (CL1)' (§2.1); Fig. 1 shows CL1 as BMI -> group-level BMI (+)",
+      "confidence": "text+figure"
+    }
+  ]
+}

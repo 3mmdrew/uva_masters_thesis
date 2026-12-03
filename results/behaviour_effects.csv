@@ -1,0 +1,91 @@
+source,target,reference,consensus,reversed
+basal metabolic rate,group-level bmi,-0.28183966144466244,0.8805673874918827,1.0
+basal metabolic rate,healthy bmi,0.0,0.0,0.179
+basal metabolic rate,individual bmi,-0.4178078648184027,1.383643902412538,1.0
+basal metabolic rate,individual ideal bmi,-0.12158408013911672,0.3506943743804849,1.0
+basal metabolic rate,norm,-0.18514188909098472,0.5557726138233756,1.0
+basal metabolic rate,physical activity level,0.08260396309657819,-0.22467759623663525,1.0
+basal metabolic rate,sociocultural ideal bmi,0.0,0.0,0.028
+basal metabolic rate,total daily energy expenditure,0.5316908261448223,1.7348925079925832,0.0
+basal metabolic rate,total daily energy intake,-0.08403810848750083,0.2256119368989256,1.0
+group-level bmi,basal metabolic rate,0.24202078911673963,0.6622381734115514,0.0
+group-level bmi,healthy bmi,0.0,0.0,0.101
+group-level bmi,individual bmi,0.38123965750606825,1.0357335544015842,0.0
+group-level bmi,individual ideal bmi,0.6237075555753792,0.8356486049140428,0.0
+group-level bmi,norm,0.9508175636422413,1.258733140506533,0.0
+group-level bmi,physical activity level,-0.4034073000564818,-0.5468778126513318,0.0
+group-level bmi,sociocultural ideal bmi,0.0,0.0,0.025
+group-level bmi,total daily energy expenditure,-0.08791007091453384,0.8721592763933617,0.744
+group-level bmi,total daily energy intake,0.39751979773466045,0.5361317105730168,0.0
+healthy bmi,basal metabolic rate,0.34918611776220587,1.031846139124612,0.0
+healthy bmi,group-level bmi,0.3649065445579638,1.0170641755263397,0.0
+healthy bmi,individual bmi,0.5409198242561322,1.5631642839326445,0.0
+healthy bmi,individual ideal bmi,0.949913444619385,1.244576999687269,0.0
+healthy bmi,norm,0.2557233137277827,0.6908974711780895,0.0
+healthy bmi,physical activity level,-0.6026946778876704,-0.775044537560568,0.0
+healthy bmi,sociocultural ideal bmi,0.0,0.0,0.025
+healthy bmi,total daily energy expenditure,-0.12467574582655834,1.364321390875515,0.744
+healthy bmi,total daily energy intake,0.5995778965948857,0.7781930305744824,0.0
+individual bmi,basal metabolic rate,0.6642425329676618,2.210395606204982,0.0
+individual bmi,group-level bmi,0.6813067801434503,2.0678913619474693,0.0
+individual bmi,healthy bmi,0.0,0.0,0.103
+individual bmi,individual ideal bmi,0.30629130046375097,0.8705976760303593,0.0
+individual bmi,norm,0.447464756392011,1.2710864375057445,0.0
+individual bmi,physical activity level,-0.20730993784149723,-0.5784302345968435,0.0
+individual bmi,sociocultural ideal bmi,0.0,0.0,0.034
+individual bmi,total daily energy expenditure,0.28837319562059915,1.8698061532107784,0.196
+individual bmi,total daily energy intake,0.20934710743258117,0.594275064752561,0.0
+individual ideal bmi,basal metabolic rate,0.5108665007120928,1.5907231013193321,0.0
+individual ideal bmi,group-level bmi,0.5678454663325684,1.5194374520950502,0.0
+individual ideal bmi,healthy bmi,0.0,0.0,0.158
+individual ideal bmi,individual bmi,0.8270445660617016,2.3060491240282346,0.0
+individual ideal bmi,norm,0.39375379841600333,1.0528934252594853,0.0
+individual ideal bmi,physical activity level,-0.9508592563547111,-1.2614459925384829,0.0
+individual ideal bmi,sociocultural ideal bmi,0.0,0.0,0.031
+individual ideal bmi,total daily energy expenditure,-0.2308541496509131,2.0288796973817833,0.744
+individual ideal bmi,total daily energy intake,0.9568684953311488,1.2708424288228264,0.0
+norm,basal metabolic rate,0.3549429944604574,1.0092771804375738,0.0
+norm,group-level bmi,0.39192797284609937,1.078467025820655,0.0
+norm,healthy bmi,0.0,0.0,0.095
+norm,individual bmi,0.5554639497303897,1.495528850108901,0.0
+norm,individual ideal bmi,0.971085010439835,1.2893585150698887,0.0
+norm,physical activity level,-0.6124120522647365,-0.8049167055855564,0.0
+norm,sociocultural ideal bmi,0.0,0.0,0.027
+norm,total daily energy expenditure,-0.14133974489020532,1.3166192100323293,0.744
+norm,total daily energy intake,0.6132492970628671,0.8127521491339031,0.0
+physical activity level,basal metabolic rate,-0.2909480179724765,-0.8993938712802139,0.0
+physical activity level,group-level bmi,-0.29766246211763414,-0.846130531679588,0.0
+physical activity level,healthy bmi,0.0,0.0,0.101
+physical activity level,individual bmi,-0.44669094360667355,-1.28038510147727,0.0
+physical activity level,individual ideal bmi,-0.14144305975652544,-0.38611234004430695,0.0
+physical activity level,norm,-0.19822935288967247,-0.5517251005830888,0.0
+physical activity level,sociocultural ideal bmi,0.0,0.0,0.024
+physical activity level,total daily energy expenditure,0.5726761265376634,-1.652938745015407,1.0
+physical activity level,total daily energy intake,-0.08945975884993365,-0.24658111720053677,0.0
+sociocultural ideal bmi,basal metabolic rate,0.23261754687646355,0.6954757786409516,0.0
+sociocultural ideal bmi,group-level bmi,0.24054281619568724,0.6723970956116654,0.0
+sociocultural ideal bmi,healthy bmi,0.0,0.0,0.103
+sociocultural ideal bmi,individual bmi,0.35090120820798837,1.0167514216196303,0.0
+sociocultural ideal bmi,individual ideal bmi,0.6035726686903669,0.8001074396256102,0.0
+sociocultural ideal bmi,norm,0.9477461075924829,1.2265214953673595,0.0
+sociocultural ideal bmi,physical activity level,-0.3976452530589868,-0.5108350402209723,0.0
+sociocultural ideal bmi,total daily energy expenditure,-0.08692992756505633,0.8911805822210044,0.744
+sociocultural ideal bmi,total daily energy intake,0.3856096107747482,0.5137640505980591,0.0
+total daily energy expenditure,basal metabolic rate,-0.43616899001941134,1.4924670574390042,1.0
+total daily energy expenditure,group-level bmi,-0.4574517598450156,1.3028313984743773,1.0
+total daily energy expenditure,healthy bmi,0.0,0.0,0.178
+total daily energy expenditure,individual bmi,-0.6616013711975206,2.1329404180091354,1.0
+total daily energy expenditure,individual ideal bmi,-0.19556611940148028,0.5592921267488431,1.0
+total daily energy expenditure,norm,-0.29418203560047906,0.8328727378048,1.0
+total daily energy expenditure,physical activity level,0.13436043485888685,-0.3734512044623526,1.0
+total daily energy expenditure,sociocultural ideal bmi,0.0,0.0,0.025
+total daily energy expenditure,total daily energy intake,-0.1405411769005669,0.36551484900599146,1.0
+total daily energy intake,basal metabolic rate,0.4310647005921663,1.2874553071600459,0.0
+total daily energy intake,group-level bmi,0.4477102736889149,1.2410008750605865,0.0
+total daily energy intake,healthy bmi,0.0,0.0,0.111
+total daily energy intake,individual bmi,0.6551608164644531,2.0081155722736392,0.0
+total daily energy intake,individual ideal bmi,0.20379788142293137,0.5844611751473149,0.0
+total daily energy intake,norm,0.29001211023261614,0.8338010144535105,0.0
+total daily energy intake,physical activity level,-0.12800043512686604,-0.3635312066209714,0.0
+total daily energy intake,sociocultural ideal bmi,0.0,0.0,0.034
+total daily energy intake,total daily energy expenditure,0.16276705626806084,1.165068654491256,0.196

@@ -1,0 +1,5 @@
+model,document,variant,source,target,polarity,p,lo,hi,n_r,n_b,lost,settles,reversed,factor,reversed_outcome,factor_outcome
+qwen32b,social_norms,reference,,,,,,,2,1,,,,,,
+qwen32b,social_norms,sign,physical activity level,total daily energy expenditure,-,1.0,0.9923756595384479,1.0,1,2,0.0,1.0,0.243,1.3000719467377102,0.2884444444444444,1.4512145971600459
+qwen32b,social_norms,sign,total daily energy expenditure,individual bmi,+,0.612,0.568588177086666,0.6537039706499462,2,1,0.0,1.0,0.35255555555555557,1.6346431913663801,0.5106666666666666,1.9405703752392973
+qwen32b,social_norms,consensus,,,,,,,3,0,0.0,1.0,0.25155555555555553,2.4846371974802453,0.2222222222222223,3.0074943457087118

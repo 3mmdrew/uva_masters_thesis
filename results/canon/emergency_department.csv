@@ -1,0 +1,222 @@
+raw,normalised,flip,count,cluster,canonical
+functioning of the healthcare professional,functioning of the healthcare professional,0,2761,0,functioning of the healthcare professional
+Functioning of the healthcare professional,functioning of the healthcare professional,0,590,0,functioning of the healthcare professional
+Healthcare professional functioning,healthcare professional functioning,0,14,0,functioning of the healthcare professional
+healthcare professional functioning,healthcare professional functioning,0,14,0,functioning of the healthcare professional
+healthcare professional coordination,functioning of the healthcare professional,0,2,0,functioning of the healthcare professional
+healthcare professional signaling,functioning of the healthcare professional,0,2,0,functioning of the healthcare professional
+Coordination of care,functioning of the healthcare professional,0,1,0,functioning of the healthcare professional
+Healthcare professional's signaling abilities,functioning of the healthcare professional,0,1,0,functioning of the healthcare professional
+healthcare professional's coordination of care,functioning of the healthcare professional,0,1,0,functioning of the healthcare professional
+healthcare professional's signaling abilities,functioning of the healthcare professional,0,1,0,functioning of the healthcare professional
+healthcare professional knowledge,healthcare professional schooling,0,8,1,healthcare professional schooling
+healthcare professional schooling,healthcare professional schooling,0,8,1,healthcare professional schooling
+healthcare professional education,healthcare professional schooling,0,2,1,healthcare professional schooling
+GP's education,healthcare professional schooling,0,1,1,healthcare professional schooling
+GP's knowledge of geriatric problems,healthcare professional schooling,0,1,1,healthcare professional schooling
+Geriatric medicine education,healthcare professional schooling,0,1,1,healthcare professional schooling
+Healthcare professional schooling,healthcare professional schooling,0,1,1,healthcare professional schooling
+healthcare professional's education,healthcare professional schooling,0,1,1,healthcare professional schooling
+healthcare professional's knowledge,healthcare professional schooling,0,1,1,healthcare professional schooling
+healthcare professional's schooling,healthcare professional s schooling,0,1,1,healthcare professional schooling
+availability of alternatives for the ED,availability of alternatives for the ed,0,2240,2,availability of alternatives for the ed
+Availability of alternatives for the ED,availability of alternatives for the ed,0,590,2,availability of alternatives for the ed
+availability of alternatives for the ed,availability of alternatives for the ed,0,521,2,availability of alternatives for the ed
+Availability of ED alternatives,availability of ed alternative,0,1,2,availability of alternatives for the ed
+availability of alternatives,availability of alternatives for the ed,0,1,2,availability of alternatives for the ed
+chronic addiction,chronic addiction,0,1071,3,chronic addiction
+Chronic addiction,chronic addiction,0,506,3,chronic addiction
+Substance abuse,chronic addiction,0,13,3,chronic addiction
+substance abuse,chronic addiction,0,2,3,chronic addiction
+Chronical addiction,chronical addiction,0,1,3,chronic addiction
+Chronically addiction,chronically addiction,0,1,3,chronic addiction
+therapy compliance,therapy compliance,0,1075,4,therapy compliance
+Therapy compliance,therapy compliance,0,518,4,therapy compliance
+therapy adherence,therapy compliance,0,1,4,therapy compliance
+Waiting times for out-patient-clinics,waiting times for out-patient-clinic,0,1,5,waiting times for out-patient-clinic
+Subacute disease,subacute disease,0,1,6,subacute disease
+Weak social relationships,weak social relationship,0,5,7,weak social relationship
+willingness of social network,willingness of social network,0,1075,8,willingness of social network
+Willingness of social network,willingness of social network,0,518,8,willingness of social network
+informal care,informal care,0,1113,9,informal care
+Informal care,informal care,0,573,9,informal care
+Lack of recovery after an ED visit,recovery after an ed visit,1,1,10,recovery after an ed visit
+Reduction in nursing home beds,nursing home bed,1,1,11,nursing home bed
+Unavailability of timely home care,unavailability of timely home care,0,1,12,unavailability of timely home care
+Single diseases,single disease,0,1,13,single disease
+older persons,older person,0,2,14,older person
+size of social network,size of social network,0,1075,15,size of social network
+Size of social network,size of social network,0,518,15,size of social network
+Social relationships,social relationship,0,2,16,social relationship
+social relationships,social relationship,0,1,16,social relationship
+time,time,0,1080,17,time
+Time,time,0,537,17,time
+healthcare professional time,time,0,9,17,time
+healthcare professional's time,time,0,2,17,time
+GP's time shortage,time,0,1,17,time
+Healthcare professional time,time,0,1,17,time
+Time shortage,time,0,1,17,time
+time for healthcare professional,time,0,1,17,time
+proactive attitude,proactive attitude,0,1049,18,proactive attitude
+Proactive attitude,proactive attitude,0,459,18,proactive attitude
+government policy,government policy,0,1,19,government policy
+financial resources,financial resource,0,1056,20,financial resource
+Financial resources,financial resource,0,520,20,financial resource
+personnel,personnel,0,1096,21,personnel
+Personnel,personnel,0,549,21,personnel
+multi-morbidity,multi-morbidity,0,1098,22,multi-morbidity
+Multi-morbidity,multi-morbidity,0,563,22,multi-morbidity
+Multimorbidity,multi-morbidity,0,2,22,multi-morbidity
+Inadequate follow-up,follow-up,1,1,23,follow-up
+Disease-related factors,disease-related factor,0,2,24,disease-related factor
+need for autonomy,need for autonomy,0,1075,25,need for autonomy
+Need for autonomy,need for autonomy,0,512,25,need for autonomy
+Desire to maintain independence,need for autonomy,0,13,25,need for autonomy
+desire to maintain independence,need for autonomy,0,3,25,need for autonomy
+mental disorder,mental disorder,0,1074,26,mental disorder
+Mental disorder,mental disorder,0,520,26,mental disorder
+healthy lifestyle,healthy lifestyle,0,1075,27,healthy lifestyle
+Healthy lifestyle,healthy lifestyle,0,517,27,healthy lifestyle
+Shortage of homecare personnel,shortage of homecare personnel,0,1,28,shortage of homecare personnel
+Misdiagnosis by the consulted physician,misdiagnosis by the consulted physician,0,1,29,misdiagnosis by the consulted physician
+Inability of the healthcare system to have short-term follow-up diagnostics,inability of the healthcare system to have short-term follow-up diagnostic,0,1,30,inability of the healthcare system to have short-term follow-up diagnostic
+language/cultural barriers,language cultural barrier,0,1076,31,language cultural barrier
+Language/cultural barriers,language cultural barrier,0,520,31,language cultural barrier
+Organizational factors,organizational factor,0,2,32,organizational factor
+knowledge,knowledge,0,1079,33,knowledge
+Knowledge,knowledge,0,538,33,knowledge
+healthcare professional shortage,healthcare professional shortage,0,1,34,healthcare professional shortage
+polypharmacy,polypharmacy,0,3,35,polypharmacy
+Polypharmacy,polypharmacy,0,1,35,polypharmacy
+Socio-economic deprivation,socio-economic deprivation,0,1,36,socio-economic deprivation
+Lack of availability and accessibility of GPs,availability and accessibility of gps,1,1,37,availability and accessibility of gps
+accessibility of information,accessibility of information,0,1049,38,accessibility of information
+Accessibility of information,accessibility of information,0,459,38,accessibility of information
+Feeling that their general practitioner could not answer their care demand,feeling that their general practitioner could not answer their care demand,0,1,39,feeling that their general practitioner could not answer their care demand
+education level,education level,0,1073,40,education level
+Education level,education level,0,520,40,education level
+Inadequate education,education level,1,1,40,education level
+Feeling of a crisis,feeling of a crisis,0,1,41,feeling of a crisis
+diagnostic resources,diagnostic resource,0,1049,42,diagnostic resource
+Diagnostic resources,diagnostic resource,0,429,42,diagnostic resource
+Diagnosis resources,diagnostic resource,0,28,42,diagnostic resource
+Diagonal resources,diagnostic resource,0,2,42,diagnostic resource
+healthcare system,healthcare system,0,2,43,healthcare system
+health literacy,health literacy,0,1113,44,health literacy
+Health literacy,health literacy,0,556,44,health literacy
+feelings of fear/shame,feelings of fear shame,0,1075,45,feelings of fear shame
+Feelings of fear/shame,feelings of fear shame,0,512,45,feelings of fear shame
+Frailty's resultant factors,frailty s resultant factor,0,1,46,frailty s resultant factor
+equipment,equipment,0,1096,47,equipment
+Equipment,equipment,0,549,47,equipment
+Complexity of healthcare structure,complexity of healthcare structure,0,1,48,complexity of healthcare structure
+Ability to interpret symptoms,ability to interpret symptom,0,1,49,ability to interpret symptom
+capacity,capacity,0,1100,50,capacity
+Capacity,capacity,0,550,50,capacity
+Care capacity,capacity,0,1,50,capacity
+Acute care demand,acute care demand,0,12,51,acute care demand
+Acute care demands,acute care demand,0,2,51,acute care demand
+acute care demand,acute care demand,0,2,51,acute care demand
+acute care demands,acute care demand,0,1,51,acute care demand
+Loneliness,loneliness,0,13,52,loneliness
+loneliness,loneliness,0,3,52,loneliness
+Poor access to primary care,access to primary care,1,1,53,access to primary care
+Lack of availability and accessibility of community beds,availability and accessibility of community bed,1,1,54,availability and accessibility of community bed
+24/7 care mentality,24 7 care mentality,0,1650,55,24 7 care mentality
+Geriatric conditions,geriatric condition,0,1,56,geriatric condition
+organizational structure,organizational structure,0,1096,57,organizational structure
+Organizational structure,organizational structure,0,549,57,organizational structure
+healthcare system organization,organizational structure,0,3,57,organizational structure
+Healthcare system organization,organizational structure,0,1,57,organizational structure
+financial barriers,financial barrier,0,1100,58,financial barrier
+Financial barriers,financial barrier,0,550,58,financial barrier
+incorrect use of medication,incorrect use of medication,0,1089,59,incorrect use of medication
+Incorrect use of medication,incorrect use of medication,0,535,59,incorrect use of medication
+Ability to navigate within the healthcare system,ability to navigate within the healthcare system,0,1,60,ability to navigate within the healthcare system
+acute event,acute event,0,2761,61,acute event
+Acute event,acute event,0,590,61,acute event
+Acute events,acute event,0,29,61,acute event
+acute events,acute event,0,9,61,acute event
+Acute events (severity),acute event,0,1,61,acute event
+Lack of availability and accessibility of GP out-of-hours services,availability and accessibility of gp out-of-hours service,1,1,62,availability and accessibility of gp out-of-hours service
+Lack of availability and accessibility of at-home multidisciplinary teams,availability and accessibility of at-home multidisciplinary team,1,1,63,availability and accessibility of at-home multidisciplinary team
+frailty,frailty,0,2761,64,frailty
+Frailty,frailty,0,590,64,frailty
+Human factors,human factor,0,2,65,human factor
+older persons' ED visits,older persons ed visit,0,2043,66,older persons ed visit
+Older persons' ED visits,older persons ed visit,0,415,66,older persons ed visit
+Older persons ED visits,older persons ed visit,0,90,66,older persons ed visit
+Older persons’ ED visits,older persons ed visit,0,43,66,older persons ed visit
+older persons ED visits,older persons ed visit,0,40,66,older persons ed visit
+older persons’ ED visits,older persons ed visit,0,29,66,older persons ed visit
+ED visit,older persons ed visit,0,1,66,older persons ed visit
+ED visits,older persons ed visit,0,1,66,older persons ed visit
+Emergency department visits,older persons ed visit,0,1,66,older persons ed visit
+emergency department visits,older persons ed visit,0,1,66,older persons ed visit
+patient's ED visits,older persons ed visit,0,1,66,older persons ed visit
+Incomplete discharge information at the ED,incomplete discharge information at the ed,0,1,67,incomplete discharge information at the ed
+cognitive disorder,cognitive disorder,0,1094,68,cognitive disorder
+Cognitive disorder,cognitive disorder,0,563,68,cognitive disorder
+cognitive impairment,cognitive disorder,0,2,68,cognitive disorder
+Cognitive impairment,cognitive disorder,0,1,68,cognitive disorder
+healthcare avoidance behavior,healthcare avoidance behavior,0,1090,69,healthcare avoidance behavior
+Healthcare avoidance behavior,healthcare avoidance behavior,0,576,69,healthcare avoidance behavior
+GP's quality of care,healthcare professional quality of care,0,1,70,healthcare professional quality of care
+Lower quality of care,healthcare professional quality of care,1,1,70,healthcare professional quality of care
+healthcare professional quality of care,healthcare professional quality of care,0,1,70,healthcare professional quality of care
+healthcare professional,healthcare professional,0,15,71,healthcare professional
+Healthcare professional,healthcare professional,0,1,71,healthcare professional
+Acute event's effect on acute event's effect on frailty,acute event s effect on acute event s effect on frailty,0,1,72,acute event s effect on acute event s effect on frailty
+Acute event's effect on acute event's effect on healthcare professional functioning,acute event s effect on acute event s effect on healthcare professional functioning,0,1,73,acute event s effect on acute event s effect on healthcare professional functioning
+Acute event's effect on availability of alternatives for the ED,acute event s effect on availability of alternatives for the ed,0,2,74,acute event s effect on availability of alternatives for the ed
+Acute event's effect on frailty,acute event s effect on frailty,0,2,75,acute event s effect on frailty
+Acute event's effect on functioning of the healthcare professional,acute event s effect on functioning of the healthcare professional,0,1,76,acute event s effect on functioning of the healthcare professional
+Acute event's effect on healthcare avoidance behavior,acute event s effect on healthcare avoidance behavior,0,1,77,acute event s effect on healthcare avoidance behavior
+Acute event's effect on healthcare professional functioning,acute event s effect on healthcare professional functioning,0,1,78,acute event s effect on healthcare professional functioning
+Availability of alternatives for the ED's effect on acute event,availability of alternatives for the ed s effect on acute event,0,2,79,availability of alternatives for the ed s effect on acute event
+availability of alternatives for the ED's effect on acute event,availability of alternatives for the ed s effect on acute event,0,1,79,availability of alternatives for the ed s effect on acute event
+Availability of alternatives for the ED's effect on availability of alternatives for the ED's effect on acute event,availability of alternatives for the ed s effect on availability of alternatives for the ed s effect on acute event,0,1,80,availability of alternatives for the ed s effect on availability of alternatives for the ed s effect on acute event
+Availability of alternatives for the ED's effect on availability of alternatives for the ED's effect on frailty,availability of alternatives for the ed s effect on availability of alternatives for the ed s effect on frailty,0,1,81,availability of alternatives for the ed s effect on availability of alternatives for the ed s effect on frailty
+Availability of alternatives for the ED's effect on frailty,availability of alternatives for the ed s effect on frailty,0,2,82,availability of alternatives for the ed s effect on frailty
+availability of alternatives for the ED's effect on frailty,availability of alternatives for the ed s effect on frailty,0,1,82,availability of alternatives for the ed s effect on frailty
+availability of alternatives for the ED's effect on functioning of the healthcare professional,availability of alternatives for the ed s effect on functioning of the healthcare professional,0,1,83,availability of alternatives for the ed s effect on functioning of the healthcare professional
+Availability of alternatives for the ED's effect on healthcare avoidance behavior,availability of alternatives for the ed s effect on healthcare avoidance behavior,0,1,84,availability of alternatives for the ed s effect on healthcare avoidance behavior
+Availability of alternatives for the ED's effect on healthcare professional functioning,availability of alternatives for the ed s effect on healthcare professional functioning,0,1,85,availability of alternatives for the ed s effect on healthcare professional functioning
+frailty effect on healthcare professional,frailty effect on healthcare professional,0,1,86,frailty effect on healthcare professional
+Frailty's effect on acute event,frailty s effect on acute event,0,1,87,frailty s effect on acute event
+Frailty's effect on acute events,frailty s effect on acute event,0,1,87,frailty s effect on acute event
+frailty's effect on acute event,frailty s effect on acute event,0,1,87,frailty s effect on acute event
+Frailty's effect on availability of alternatives for the ED,frailty s effect on availability of alternatives for the ed,0,2,88,frailty s effect on availability of alternatives for the ed
+frailty's effect on availability of alternatives for the ED,frailty s effect on availability of alternatives for the ed,0,1,88,frailty s effect on availability of alternatives for the ed
+Frailty's effect on frailty's effect on availability of alternatives for the ED,frailty s effect on frailty s effect on availability of alternatives for the ed,0,1,89,frailty s effect on frailty s effect on availability of alternatives for the ed
+Frailty's effect on frailty's effect on healthcare professional functioning,frailty s effect on frailty s effect on healthcare professional functioning,0,1,90,frailty s effect on frailty s effect on healthcare professional functioning
+Frailty's effect on functioning of the healthcare professional,frailty s effect on functioning of the healthcare professional,0,1,91,frailty s effect on functioning of the healthcare professional
+Frailty's effect on healthcare avoidance behavior,frailty s effect on healthcare avoidance behavior,0,1,92,frailty s effect on healthcare avoidance behavior
+Frailty's effect on healthcare professional functioning,frailty s effect on healthcare professional functioning,0,1,93,frailty s effect on healthcare professional functioning
+frailty's effect on healthcare professional functioning,frailty s effect on healthcare professional functioning,0,1,93,frailty s effect on healthcare professional functioning
+Frailty's effect on healthcare professional functioning's effect on acute event,frailty s effect on healthcare professional functioning s effect on acute event,0,1,94,frailty s effect on healthcare professional functioning s effect on acute event
+Frailty's effect on healthcare professional functioning's effect on availability of alternatives for the ED,frailty s effect on healthcare professional functioning s effect on availability of alternatives for the ed,0,1,95,frailty s effect on healthcare professional functioning s effect on availability of alternatives for the ed
+Frailty's effect on healthcare professional functioning's effect on frailty,frailty s effect on healthcare professional functioning s effect on frailty,0,1,96,frailty s effect on healthcare professional functioning s effect on frailty
+Frailty's effect on informal care,frailty s effect on informal care,0,1,97,frailty s effect on informal care
+Frailty's effect on knowledge,frailty s effect on knowledge,0,1,98,frailty s effect on knowledge
+Functioning of the healthcare professional's effect on acute event,functioning of the healthcare professional s effect on acute event,0,1,99,functioning of the healthcare professional s effect on acute event
+functioning of the healthcare professional's effect on acute event,functioning of the healthcare professional s effect on acute event,0,1,99,functioning of the healthcare professional s effect on acute event
+Functioning of the healthcare professional's effect on availability of alternatives for the ED,functioning of the healthcare professional s effect on availability of alternatives for the ed,0,1,100,functioning of the healthcare professional s effect on availability of alternatives for the ed
+functioning of the healthcare professional's effect on availability of alternatives for the ED,functioning of the healthcare professional s effect on availability of alternatives for the ed,0,1,100,functioning of the healthcare professional s effect on availability of alternatives for the ed
+Functioning of the healthcare professional's effect on frailty,functioning of the healthcare professional s effect on frailty,0,1,101,functioning of the healthcare professional s effect on frailty
+functioning of the healthcare professional's effect on frailty,functioning of the healthcare professional s effect on frailty,0,1,101,functioning of the healthcare professional s effect on frailty
+Functioning of the healthcare professional's effect on healthcare avoidance behavior,functioning of the healthcare professional s effect on healthcare avoidance behavior,0,1,102,functioning of the healthcare professional s effect on healthcare avoidance behavior
+Health literacy's effect on frailty,health literacy s effect on frailty,0,1,103,health literacy s effect on frailty
+Healthcare avoidance behavior's effect on acute event,healthcare avoidance behavior s effect on acute event,0,1,104,healthcare avoidance behavior s effect on acute event
+Healthcare avoidance behavior's effect on availability of alternatives for the ED,healthcare avoidance behavior s effect on availability of alternatives for the ed,0,1,105,healthcare avoidance behavior s effect on availability of alternatives for the ed
+Healthcare avoidance behavior's effect on frailty,healthcare avoidance behavior s effect on frailty,0,1,106,healthcare avoidance behavior s effect on frailty
+Healthcare avoidance behavior's effect on functioning of the healthcare professional,healthcare avoidance behavior s effect on functioning of the healthcare professional,0,1,107,healthcare avoidance behavior s effect on functioning of the healthcare professional
+Healthcare professional functioning's effect on acute event,healthcare professional functioning s effect on acute event,0,1,108,healthcare professional functioning s effect on acute event
+Healthcare professional functioning's effect on availability of alternatives for the ED,healthcare professional functioning s effect on availability of alternatives for the ed,0,2,109,healthcare professional functioning s effect on availability of alternatives for the ed
+Healthcare professional functioning's effect on frailty,healthcare professional functioning s effect on frailty,0,1,110,healthcare professional functioning s effect on frailty
+Healthcare professional functioning's effect on healthcare professional functioning,healthcare professional functioning s effect on healthcare professional functioning,0,1,111,healthcare professional functioning s effect on healthcare professional functioning
+Healthcare professional functioning's effect on healthcare professional functioning's effect on acute event,healthcare professional functioning s effect on healthcare professional functioning s effect on acute event,0,1,112,healthcare professional functioning s effect on healthcare professional functioning s effect on acute event
+Healthcare professional functioning's effect on healthcare professional functioning's effect on availability of alternatives for the ED,healthcare professional functioning s effect on healthcare professional functioning s effect on availability of alternatives for the ed,0,1,113,healthcare professional functioning s effect on healthcare professional functioning s effect on availability of alternatives for the ed
+Healthcare professional functioning's effect on healthcare professional functioning's effect on frailty,healthcare professional functioning s effect on healthcare professional functioning s effect on frailty,0,1,114,healthcare professional functioning s effect on healthcare professional functioning s effect on frailty
+Informal care's effect on frailty,informal care s effect on frailty,0,1,115,informal care s effect on frailty
+Knowledge's effect on healthcare professional functioning,knowledge s effect on healthcare professional functioning,0,1,116,knowledge s effect on healthcare professional functioning

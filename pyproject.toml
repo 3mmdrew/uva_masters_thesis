@@ -1,0 +1,22 @@
+[project]
+name = "sampling-to-stability"
+version = "0.1.0"
+description = "Repeated LLM extraction of causal loop diagrams as Monte Carlo sampling (MSc thesis)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pydantic==2.14.1",
+    "beautifulsoup4==4.15.0",
+    "numpy==1.26.4",  # torch 2.2.2 is built against NumPy 1.x
+    "pandas==3.0.6",
+    "scipy==1.17.1",
+    "statsmodels==0.15.0",
+    "scikit-learn==1.9.1",
+    "networkx==3.7",
+    "sentence-transformers==5.7.0",
+    "transformers==4.57.6",  # transformers 5 needs torch >= 2.6
+    "torch==2.2.2",  # last release with wheels for Intel macOS, where canonicalisation runs
+    "matplotlib==3.11.2",
+]
+
+[dependency-groups]
+dev = ["ipykernel==7.4.0"]

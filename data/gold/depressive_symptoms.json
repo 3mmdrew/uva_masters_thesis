@@ -1,0 +1,336 @@
+{
+  "id": "depressive_symptoms",
+  "document": {
+    "citation": "Uleman et al. (2024), npj Complexity 1:19",
+    "doi": "10.1038/s44260-024-00017-9",
+    "license": "CC BY 4.0"
+  },
+  "reference": {
+    "origin": "Machine-readable transcription by C. Hourican, supplied by the host company",
+    "status": "corrected against the source paper; see corrections",
+    "original_link_rows": 35
+  },
+  "variables": [
+    {
+      "label": "Daily hassles (HS)",
+      "definition": "Daily hassles scale (DH) [Sum of hassles and their severity in the past month, 0–354]"
+    },
+    {
+      "label": "Perceived stress (PSS)",
+      "definition": "Perceived stress scale (PSS) [0–40]"
+    },
+    {
+      "label": "Rumination (CERQ-R)",
+      "definition": "Cognitive emotion regulation questionnaire – rumination subscale (CERQ-R) [4–20]"
+    },
+    {
+      "label": "Mindfulness (FFMQ)",
+      "definition": "Five facet mindfulness questionnaire (FFMQ) [24–120]"
+    },
+    {
+      "label": "Perceived social support (MSPSS)",
+      "definition": "Multi-dimensional scale of perceived social support (MSPSS) [1–7]"
+    },
+    {
+      "label": "Loneliness (UCLS)",
+      "definition": "UCLA loneliness scale (UCLS) [20–100]"
+    },
+    {
+      "label": "Depressive symptoms (IDS-SR)",
+      "definition": "Self-report inventory of depressive symptomatology (IDS-SR) [0–27]"
+    },
+    {
+      "label": "Sleep disturbance (PSQI)",
+      "definition": "Pittsburgh sleep quality index (PSQI) [0–21]"
+    },
+    {
+      "label": "Physical inactivity (SBQ)",
+      "definition": "Sedentary behavior questionnaire (SBQ) [Hours of sitting in a typical week]"
+    },
+    {
+      "label": "Smoking (SMQ)",
+      "definition": "Substance Matrix Mate-Q (SMQ) [number of cigarettes in the past 30 days]"
+    },
+    {
+      "label": "Prosocial behavior (PGG)",
+      "definition": "Public goods game (PGG) [unconditional contribution to a common project, 0–5 euro]"
+    },
+    {
+      "label": "Body mass index (BMI)",
+      "definition": "Body mass index (BMI) [kg/m2]"
+    },
+    {
+      "label": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "definition": "Tumor Necrosis Factor alpha (TNF-alpha), Interleukin 6 (IL-6) [pg/ml]*"
+    },
+    {
+      "label": "Anti-inflammatory processes (IL-10)",
+      "definition": "Interleukin 10 (IL-10) [pg/ml]"
+    }
+  ],
+  "links": [
+    {
+      "source": "Daily hassles (HS)",
+      "target": "Perceived stress (PSS)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Perceived stress (PSS)",
+      "target": "Sleep disturbance (PSQI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Sleep disturbance (PSQI)",
+      "target": "Depressive symptoms (IDS-SR)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Perceived stress (PSS)",
+      "target": "Depressive symptoms (IDS-SR)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Mindfulness (FFMQ)",
+      "target": "Perceived stress (PSS)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Rumination (CERQ-R)",
+      "target": "Perceived stress (PSS)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Rumination (CERQ-R)",
+      "target": "Depressive symptoms (IDS-SR)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Perceived social support (MSPSS)",
+      "target": "Body mass index (BMI)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Perceived social support (MSPSS)",
+      "target": "Perceived stress (PSS)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Perceived social support (MSPSS)",
+      "target": "Loneliness (UCLS)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Perceived social support (MSPSS)",
+      "target": "Depressive symptoms (IDS-SR)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Loneliness (UCLS)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Loneliness (UCLS)",
+      "target": "Depressive symptoms (IDS-SR)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Loneliness (UCLS)",
+      "target": "Prosocial behavior (PGG)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Prosocial behavior (PGG)",
+      "target": "Loneliness (UCLS)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Physical inactivity (SBQ)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Physical inactivity (SBQ)",
+      "target": "Body mass index (BMI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Body mass index (BMI)",
+      "target": "Sleep disturbance (PSQI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Body mass index (BMI)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "target": "Anti-inflammatory processes (IL-10)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "target": "Depressive symptoms (IDS-SR)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Smoking (SMQ)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Anti-inflammatory processes (IL-10)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Sleep disturbance (PSQI)",
+      "target": "Prosocial behavior (PGG)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Sleep disturbance (PSQI)",
+      "target": "Body mass index (BMI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Physical inactivity (SBQ)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Perceived stress (PSS)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Loneliness (UCLS)",
+      "target": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "target": "Sleep disturbance (PSQI)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Sleep disturbance (PSQI)",
+      "target": "Daily hassles (HS)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Perceived stress (PSS)",
+      "target": "Mindfulness (FFMQ)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Body mass index (BMI)",
+      "target": "Perceived social support (MSPSS)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Mindfulness (FFMQ)",
+      "target": "Loneliness (UCLS)",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Perceived stress (PSS)",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Sleep disturbance (PSQI)",
+      "polarity": "+",
+      "evidence": null
+    }
+  ],
+  "corrections": [
+    {
+      "action": "remove_duplicate",
+      "source": "Perceived stress (PSS)",
+      "target": "Sleep disturbance (PSQI)",
+      "reason": "Row appears twice in the transcription.",
+      "confidence": "file"
+    },
+    {
+      "action": "add",
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Perceived stress (PSS)",
+      "polarity": "+",
+      "reason": "In the final CLD (Fig. 5, loop RD3) and the supplementary connections list; the text states it was kept.",
+      "evidence": "Uleman et al. 2024 supplementary Excel (MOESM2, sheet Connections) and Fig. 5",
+      "confidence": "text+figure"
+    },
+    {
+      "action": "add",
+      "source": "Depressive symptoms (IDS-SR)",
+      "target": "Sleep disturbance (PSQI)",
+      "polarity": "+",
+      "reason": "In the final CLD (Fig. 5, loop RD7) and the supplementary connections list (supported by causal discovery and literature).",
+      "evidence": "Uleman et al. 2024 supplementary Excel (MOESM2, sheet Connections) and Fig. 5",
+      "confidence": "figure+supplement"
+    },
+    {
+      "action": "flip_sign",
+      "source": "Proinflammatory processes (TNF-alpha and IL-6)",
+      "target": "Anti-inflammatory processes (IL-10)",
+      "from": "-",
+      "polarity": "+",
+      "reason": "Supplementary lists '+'; Fig. 5 labels the pair as balancing loop BD1, which requires exactly one negative link (Anti -> Pro is negative).",
+      "evidence": "Uleman et al. 2024 supplementary Excel (MOESM2, sheet Connections) and Fig. 5",
+      "confidence": "figure+supplement"
+    },
+    {
+      "action": "flip_sign",
+      "source": "Loneliness (UCLS)",
+      "target": "Prosocial behavior (PGG)",
+      "from": "-",
+      "polarity": "+",
+      "reason": "Supplementary lists '+'; Fig. 5 labels the pair as balancing loop BD2, which requires exactly one negative link (Prosocial -> Loneliness is negative).",
+      "evidence": "Uleman et al. 2024 supplementary Excel (MOESM2, sheet Connections) and Fig. 5",
+      "confidence": "figure+supplement"
+    }
+  ]
+}

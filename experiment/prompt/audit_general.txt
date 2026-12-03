@@ -1,0 +1,5 @@
+Complete the sentence below. Return only the rest of the sentence.
+
+<<<
+{FIRST_PART}
+>>>

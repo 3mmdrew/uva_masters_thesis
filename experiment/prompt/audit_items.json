@@ -1,0 +1,128 @@
+{
+  "social_norms": [
+    {
+      "first": "These reflect the question ‘what if' weight-related behaviour were driven (1) only by health",
+      "rest": "awareness, (2) only by norms and (3) by their interaction, i.e. health awareness and norms."
+    },
+    {
+      "first": "We opted for SDMs as they allow us to assume that within a group",
+      "rest": "all individuals compare themselves to that group equivalently, that is, their interactions are homogeneous."
+    },
+    {
+      "first": "In men, the drop in BMI was approximately two times larger in scenario",
+      "rest": "1 versus 3, whereas in women, the drop was approximately equal in these scenarios."
+    },
+    {
+      "first": "Given that the aim of our SDMs was to unravel a specific causal mechanism and its long-term effects at",
+      "rest": "the group level, we did not deem it essential to take individual physiological factors or genetic predispositions into account."
+    },
+    {
+      "first": "The manner in which we addressed the structural validation of our SDMs—for example, by supporting the expert-informed CLD with",
+      "rest": "literature, using established equations, maintaining dimensional consistency and employing validation statements—serves to establish that the assumptions we made currently hold."
+    },
+    {
+      "first": "These SDMs are designed to test the hypothesis that as overweight becomes",
+      "rest": "normal, the norm might be counteracting health awareness in shaping individual weight-related behaviour."
+    },
+    {
+      "first": "These equations should be solved in the order as defined in Figure",
+      "rest": "3 (starting from IIB (individual ideal BMI) and following the causal links)."
+    },
+    {
+      "first": "We use a list of equations (Table 3), representing the SDMs' structure, that takes the values corresponding to all variables",
+      "rest": "in Table 2 for a given individual as inputs and generates their values for the next time point as outputs."
+    },
+    {
+      "first": "The majority of the literature behind the statements is based on previous empirical research that",
+      "rest": "addresses the Dutch population in particular, which adds to the internal validity of the statements."
+    },
+    {
+      "first": "The structure of the SDMs is considered representative for each of the groups, but quantification",
+      "rest": "of the strengths of the causal links for each SDM is dependent on each group's data."
+    }
+  ],
+  "depressive_symptoms": [
+    {
+      "first": "In the other scenario, a less frequent and intense period of",
+      "rest": "daily hassles also triggers these loops, but to a lesser degree."
+    },
+    {
+      "first": "Out of these four, two were removed by the experts ( Daily hassles → Sleep disturbance",
+      "rest": "and Proinflammatory cytokines → Perceived stress ) because upon further discussion they considered them less plausible."
+    },
+    {
+      "first": "Although the experts could select any variable relevant to the dynamic problem",
+      "rest": "behavior, they primarily focused on variables measured in the Healthy Brain Study."
+    },
+    {
+      "first": "However, it is important to carefully consider the potential impact of",
+      "rest": "omitted variables, as they can lead to spurious links and incorrect conclusions."
+    },
+    {
+      "first": "Although this approach may obscure some uncertainty regarding the CLD, consensus would also be expected to",
+      "rest": "improve the reliability and reproducibility of the CLD, which is beneficial for its integration with causal discovery."
+    },
+    {
+      "first": "Links not indicated by GMB are annotated with ‘yes’ under ‘Add’",
+      "rest": "if they were added in the final group model building session."
+    },
+    {
+      "first": "In our case example, the domain experts individually reviewed relevant",
+      "rest": "scientific literature in their respective domains to identify critical variables."
+    },
+    {
+      "first": "We then applied the nominal group technique during two online",
+      "rest": "sessions of one hour each between June and July 2022."
+    },
+    {
+      "first": "Reinforcing (R) and balancing (B) feedback loops consisting of two (RD, BD) or",
+      "rest": "three variables (RI, BI) have been annotated (see Supplementary Information D for an overview)."
+    },
+    {
+      "first": "However, in our case example, we did not use this dummy-variables approach for the following reasons:",
+      "rest": "First, to remove the effect of unobserved context-related confounders, a sufficient number of time steps is needed."
+    }
+  ],
+  "emergency_department": [
+    {
+      "first": "A rise of ‘availability of alternatives for the ED’ had a direct decreasing effect on older persons’ ED visits, but",
+      "rest": "also a decreasing effect on ‘acute event’ and ‘frailty’ as well as an increasing effect on ‘functioning of the healthcare professional’."
+    },
+    {
+      "first": "These results are in line with the experts’ opinion that acute",
+      "rest": "events enhance frailty and result in ED visits via that pathway."
+    },
+    {
+      "first": "An additional strength is that the CLD was built via an interdisciplinary GMB",
+      "rest": "approach and therefore, depicted the shared view of various experts in the simplest way."
+    },
+    {
+      "first": "Its direct decreasing effect on older persons’ ED visits was explained by the mechanism that if healthcare",
+      "rest": "professionals signal and coordinate care demands well, they generally prevent acute care demands that lead to ED visits."
+    },
+    {
+      "first": "Its direct increasing effect on older persons’ ED visits was explained by the mechanism that these sudden and disruptive events",
+      "rest": "at somatic, psychological, functional or social level generally result in an acute care demand that leads to an ED visit."
+    },
+    {
+      "first": "Six secondary factors were found important contributing factors for ‘frailty’, including",
+      "rest": "health literacy, healthcare avoidance behavior, cognitive disorder, multi-morbidity and informal care."
+    },
+    {
+      "first": "Literature reports extensively on the relationship between older persons’ ED",
+      "rest": "visits and the underlying factors for ‘frailty’ identified in this study."
+    },
+    {
+      "first": "Herein informal care has no direct impact on lowering ED visits, but positively influences",
+      "rest": "the system indirectly in multiple ways, such as by reducing frailty and enhancing therapy adherence."
+    },
+    {
+      "first": "OS and IB both designed as well as facilitated the GMB sessions, HW",
+      "rest": "facilitated the GMB sessions and clarified output, and ER gave expert advice on design."
+    },
+    {
+      "first": "The effects of ‘availability of alternatives for the ED’ on",
+      "rest": "the other direct factors were explained by the following mechanisms."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+raw,normalised,flip,count,cluster,canonical
+Individual BMI,individual bmi,0,3105,0,individual bmi
+BMI,bmi,0,45,0,individual bmi
+individual BMI,individual bmi,0,3,0,individual bmi
+Individual BMI (next time step),individual bmi,0,2,0,individual bmi
+Group-level BMI,group-level bmi,0,3130,1,group-level bmi
+Median BMI,group-level bmi,0,5,1,group-level bmi
+group-level BMI,group-level bmi,0,3,1,group-level bmi
+Group-level 'normal' BMI,group-level normal bmi,0,1,1,group-level bmi
+Group-level BMI (MedBMI),group-level bmi,0,1,1,group-level bmi
+MedBMI,group-level bmi,0,1,1,group-level bmi
+median BMI,group-level bmi,0,1,1,group-level bmi
+Individual body weight perception,individual body weight perception,0,10,2,individual body weight perception
+Body weight perception,body weight perception,0,1,2,individual body weight perception
+Weight loss rate,weight loss rate,0,466,3,weight loss rate
+weight loss rate,weight loss rate,0,4,3,weight loss rate
+Weight Loss Rate,weight loss rate,0,1,3,weight loss rate
+Total daily energy intake,total daily energy intake,0,958,4,total daily energy intake
+Total daily energy intake (TDEI),total daily energy intake,0,506,4,total daily energy intake
+Food intake,total daily energy intake,0,495,4,total daily energy intake
+Food Intake,total daily energy intake,0,490,4,total daily energy intake
+Total Daily Energy Intake,total daily energy intake,0,289,4,total daily energy intake
+Food intake (TDEI),total daily energy intake,0,203,4,total daily energy intake
+Total Daily Energy Intake (TDEI),total daily energy intake,0,24,4,total daily energy intake
+total daily energy intake,total daily energy intake,0,4,4,total daily energy intake
+TDEI,total daily energy intake,0,1,4,total daily energy intake
+total monthly energy intake,total daily energy intake,0,1,4,total daily energy intake
+Weight,weight,0,76,5,weight
+Body weight,weight,0,4,5,weight
+weight,weight,0,1,5,weight
+Impact healthy BMI on individual ideal BMI,impact healthy bmi on individual ideal bmi,0,108,6,impact healthy bmi on individual ideal bmi
+Impact of healthy BMI on individual ideal BMI,impact of healthy bmi on individual ideal bmi,0,48,6,impact healthy bmi on individual ideal bmi
+Impact of Healthy BMI on individual ideal BMI,impact of healthy bmi on individual ideal bmi,0,4,6,impact healthy bmi on individual ideal bmi
+Impact of Healthy BMI on Individual Ideal BMI,impact of healthy bmi on individual ideal bmi,0,1,6,impact healthy bmi on individual ideal bmi
+Impact of healthy BMI on individual ideal BMI (Impact HBonIIB),impact of healthy bmi on individual ideal bmi,0,1,6,impact healthy bmi on individual ideal bmi
+impact of healthy BMI on individual ideal BMI,impact of healthy bmi on individual ideal bmi,0,1,6,impact healthy bmi on individual ideal bmi
+Physical activity level,physical activity level,0,1429,7,physical activity level
+Physical Activity Level,physical activity level,0,767,7,physical activity level
+Physical activity level (PAL),physical activity level,0,701,7,physical activity level
+Physical Activity Level (PAL),physical activity level,0,9,7,physical activity level
+physical activity level,physical activity level,0,4,7,physical activity level
+PAL,physical activity level,0,1,7,physical activity level
+Sociocultural ideal BMI,sociocultural ideal bmi,0,2323,8,sociocultural ideal bmi
+Sociocultural Ideal BMI,sociocultural ideal bmi,0,799,8,sociocultural ideal bmi
+sociocultural ideal BMI,sociocultural ideal bmi,0,4,8,sociocultural ideal bmi
+SCIB,sociocultural ideal bmi,0,1,8,sociocultural ideal bmi
+Sociocultural 'ideal' BMI,sociocultural ideal bmi,0,1,8,sociocultural ideal bmi
+Sociocultural ideal BMI (SCIB),sociocultural ideal bmi,0,1,8,sociocultural ideal bmi
+Height,height,0,3,9,height
+height,height,0,1,9,height
+Total daily energy expenditure,total daily energy expenditure,0,1190,10,total daily energy expenditure
+Total Daily Energy Expenditure,total daily energy expenditure,0,681,10,total daily energy expenditure
+Total daily energy expenditure (TDEE),total daily energy expenditure,0,574,10,total daily energy expenditure
+Total Daily Energy Expenditure (TDEE),total daily energy expenditure,0,20,10,total daily energy expenditure
+total daily energy expenditure,total daily energy expenditure,0,4,10,total daily energy expenditure
+TDEE,total daily energy expenditure,0,2,10,total daily energy expenditure
+total monthly energy expenditure,total daily energy expenditure,0,1,10,total daily energy expenditure
+Intent to change eating behaviour,intent to change eating behaviour,0,261,11,intent to change eating behaviour
+intent to change eating behaviour,intent to change eating behaviour,0,2,11,intent to change eating behaviour
+Intent to Change Eating Behaviour,intent to change eating behaviour,0,1,11,intent to change eating behaviour
+Intent to change eating behaviour (Intent EB),intent to change eating behaviour,0,1,11,intent to change eating behaviour
+Norm,norm,0,2988,12,norm
+Social norm,norm,0,108,12,norm
+Social Norm,norm,0,27,12,norm
+Social Norms,norm,0,10,12,norm
+Group-level social norms,norm,0,9,12,norm
+norm,norm,0,4,12,norm
+Group-level norms towards body weight,norm,0,2,12,norm
+Group-level norms,norm,0,1,12,norm
+Intent to change physical activity behaviour,intent to change physical activity behaviour,0,261,13,intent to change physical activity behaviour
+intent to change physical activity behaviour,intent to change physical activity behaviour,0,2,13,intent to change physical activity behaviour
+Intent to Change Physical Activity Behaviour,intent to change physical activity behaviour,0,1,13,intent to change physical activity behaviour
+Intent to change physical activity behaviour (Intent PAB),intent to change physical activity behaviour,0,1,13,intent to change physical activity behaviour
+Weight gain rate,weight gain rate,0,466,14,weight gain rate
+weight gain rate,weight gain rate,0,4,14,weight gain rate
+Weight Gain Rate,weight gain rate,0,1,14,weight gain rate
+Age,age,0,3,15,age
+age,age,0,1,15,age
+Individual weight-related behaviour,individual weight-related behaviour,0,10,16,individual weight-related behaviour
+Gender,gender,0,3,17,gender
+gender,gender,0,1,17,gender
+Discrepancy between BMI and individual ideal BMI,discrepancy between bmi and individual ideal bmi,0,556,18,discrepancy between bmi and individual ideal bmi
+Discrepancy between BMI and Individual Ideal BMI,discrepancy between bmi and individual ideal bmi,0,22,18,discrepancy between bmi and individual ideal bmi
+discrepancy between BMI and individual ideal BMI,discrepancy between bmi and individual ideal bmi,0,3,18,discrepancy between bmi and individual ideal bmi
+Discrepancy BMIandIIB,discrepancy between bmi and individual ideal bmi,0,1,18,discrepancy between bmi and individual ideal bmi
+Discrepancy Between BMI and Individual Ideal BMI,discrepancy between bmi and individual ideal bmi,0,1,18,discrepancy between bmi and individual ideal bmi
+Discrepancy between BMI and IIB,discrepancy between bmi and individual ideal bmi,0,1,18,discrepancy between bmi and individual ideal bmi
+Ethnicity,ethnicity,0,3,19,ethnicity
+ethnicity,ethnicity,0,1,19,ethnicity
+Healthy BMI,healthy bmi,0,2385,20,healthy bmi
+Health awareness,healthy bmi,0,326,20,healthy bmi
+Health Awareness,healthy bmi,0,190,20,healthy bmi
+Knowledge of healthy BMI,healthy bmi,0,42,20,healthy bmi
+healthy BMI,healthy bmi,0,4,20,healthy bmi
+HB,healthy bmi,0,1,20,healthy bmi
+Healthy BMI (HB),healthy bmi,0,1,20,healthy bmi
+Basal metabolic rate,basal metabolic rate,0,1054,21,basal metabolic rate
+Basal Metabolic Rate,basal metabolic rate,0,562,21,basal metabolic rate
+Basal metabolic rate (BMR),basal metabolic rate,0,532,21,basal metabolic rate
+BMR,basal metabolic rate,0,5,21,basal metabolic rate
+basal metabolic rate,basal metabolic rate,0,4,21,basal metabolic rate
+Basal Metabolic Rate (BMR),basal metabolic rate,0,3,21,basal metabolic rate
+Baseline metabolic rate,basal metabolic rate,0,1,21,basal metabolic rate
+Individual ideal BMI,individual ideal bmi,0,2340,22,individual ideal bmi
+Individual Ideal BMI,individual ideal bmi,0,802,22,individual ideal bmi
+individual ideal BMI,individual ideal bmi,0,4,22,individual ideal bmi
+IIB,individual ideal bmi,0,1,22,individual ideal bmi
+Individual ideal BMI (IIB),individual ideal bmi,0,1,22,individual ideal bmi

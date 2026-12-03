@@ -1,0 +1,101 @@
+label_a,label_b,distance,decision
+individual bmi,individual ideal bmi,0.11933177709579468,0.0
+total daily energy expenditure,total daily energy intake,0.12586331367492676,0.0
+bmi,healthy bmi,0.13815510272979736,0.0
+impact healthy bmi on individual ideal bmi,individual ideal bmi,0.14646577835083008,0.0
+healthy bmi,impact healthy bmi on individual ideal bmi,0.1500258445739746,0.0
+impact of healthy bmi on individual ideal bmi,individual ideal bmi,0.15081024169921875,0.0
+healthy bmi,impact of healthy bmi on individual ideal bmi,0.15301120281219482,0.0
+healthy bmi,individual bmi,0.16531801223754883,0.0
+discrepancy between bmi and individual ideal bmi,individual ideal bmi,0.17033660411834717,0.0
+bmi,individual ideal bmi,0.18344759941101074,0.0
+group-level bmi,individual bmi,0.18515801429748535,0.0
+healthy bmi,individual ideal bmi,0.19546616077423096,0.0
+impact healthy bmi on individual ideal bmi,individual bmi,0.20122206211090088,0.0
+discrepancy between bmi and individual ideal bmi,impact of healthy bmi on individual ideal bmi,0.2025160789489746,0.0
+impact of healthy bmi on individual ideal bmi,individual bmi,0.20294445753097534,0.0
+individual ideal bmi,sociocultural ideal bmi,0.21100842952728271,0.0
+group-level normal bmi,individual bmi,0.21784186363220215,0
+bmi,group-level bmi,0.2273092269897461,0.0
+discrepancy between bmi and individual ideal bmi,impact healthy bmi on individual ideal bmi,0.22990530729293823,0.0
+individual body weight perception,individual weight-related behaviour,0.24558842182159424,0
+discrepancy between bmi and individual ideal bmi,individual bmi,0.24962884187698364,0.0
+group-level bmi,individual ideal bmi,0.2651568055152893,0.0
+bmi,group-level normal bmi,0.2708010673522949,0
+group-level normal bmi,individual ideal bmi,0.2731834650039673,0
+group-level normal bmi,healthy bmi,0.274827241897583,0
+bmi,impact healthy bmi on individual ideal bmi,0.2785559892654419,0.0
+bmi,impact of healthy bmi on individual ideal bmi,0.2786656618118286,0.0
+group-level bmi,healthy bmi,0.2792320251464844,0.0
+group-level bmi,impact healthy bmi on individual ideal bmi,0.29352420568466187,0.0
+group-level normal bmi,impact healthy bmi on individual ideal bmi,0.29700326919555664,0
+bmi,sociocultural ideal bmi,0.29875051975250244,0.0
+group-level normal bmi,impact of healthy bmi on individual ideal bmi,0.3024548292160034,0
+group-level bmi,impact of healthy bmi on individual ideal bmi,0.30557548999786377,0.0
+individual bmi,sociocultural ideal bmi,0.3111485242843628,0.0
+bmi,discrepancy between bmi and individual ideal bmi,0.31182926893234253,0.0
+weight gain rate,weight loss rate,0.315557062625885,0.0
+body weight perception,individual weight-related behaviour,0.31572258472442627,0
+group-level bmi,sociocultural ideal bmi,0.3170256018638611,0.0
+impact of healthy bmi on individual ideal bmi,sociocultural ideal bmi,0.3234350085258484,0.0
+impact healthy bmi on individual ideal bmi,sociocultural ideal bmi,0.32387685775756836,0.0
+intent to change physical activity behaviour,physical activity level,0.32430195808410645,0.0
+discrepancy between bmi and individual ideal bmi,healthy bmi,0.3273664712905884,0.0
+group-level normal bmi,sociocultural ideal bmi,0.3296687602996826,0
+intent to change eating behaviour,intent to change physical activity behaviour,0.3340499997138977,0.0
+bmi,weight,0.3372145891189575,0.0
+healthy bmi,sociocultural ideal bmi,0.3492262363433838,0.0
+discrepancy between bmi and individual ideal bmi,sociocultural ideal bmi,0.35532402992248535,0.0
+discrepancy between bmi and individual ideal bmi,group-level normal bmi,0.3586001992225647,0
+discrepancy between bmi and individual ideal bmi,group-level bmi,0.370442271232605,0.0
+body weight perception,weight,0.38674914836883545,0
+individual body weight perception,weight,0.40699172019958496,0
+individual weight-related behaviour,weight,0.42659926414489746,0
+individual bmi,individual weight-related behaviour,0.43190300464630127,0
+individual bmi,weight,0.4322638511657715,0.0
+individual bmi,individual body weight perception,0.4694055914878845,0
+group-level bmi,individual weight-related behaviour,0.47795116901397705,0
+impact of healthy bmi on individual ideal bmi,individual weight-related behaviour,0.48865199089050293,0
+healthy bmi,weight,0.49466216564178467,0.0
+basal metabolic rate,weight loss rate,0.5034229159355164,0.0
+impact healthy bmi on individual ideal bmi,individual weight-related behaviour,0.5034425854682922,0
+individual weight-related behaviour,intent to change eating behaviour,0.5037092566490173,0
+individual weight-related behaviour,weight gain rate,0.5105423331260681,0
+weight,weight gain rate,0.5106200575828552,0.0
+group-level normal bmi,individual weight-related behaviour,0.512637734413147,0
+group-level bmi,weight,0.5126380324363708,0.0
+individual body weight perception,individual ideal bmi,0.5190001130104065,0
+discrepancy between bmi and individual ideal bmi,individual weight-related behaviour,0.5229346752166748,0
+individual ideal bmi,individual weight-related behaviour,0.525802493095398,0
+body weight perception,individual bmi,0.5277949571609497,0
+height,weight,0.5292922258377075,0
+individual ideal bmi,weight,0.533390998840332,0
+body weight perception,weight gain rate,0.5425819754600525,0
+group-level bmi,individual body weight perception,0.5446179509162903,0
+bmi,body weight perception,0.5469620823860168,0
+ethnicity,gender,0.5479979515075684,0
+individual body weight perception,weight gain rate,0.5526034832000732,0
+individual weight-related behaviour,intent to change physical activity behaviour,0.55359947681427,0
+bmi,individual weight-related behaviour,0.5545326471328735,0
+impact of healthy bmi on individual ideal bmi,individual body weight perception,0.5559252500534058,0
+bmi,individual body weight perception,0.5574892163276672,0
+bmi,height,0.5587069988250732,0
+group-level normal bmi,weight,0.5606052875518799,0
+age,gender,0.5614994764328003,0
+body weight perception,individual ideal bmi,0.5637845993041992,0
+impact healthy bmi on individual ideal bmi,individual body weight perception,0.5688856840133667,0
+discrepancy between bmi and individual ideal bmi,individual body weight perception,0.5703520178794861,0
+individual bmi,weight gain rate,0.5705521702766418,0
+weight,weight loss rate,0.5750837922096252,0
+body weight perception,weight loss rate,0.5763002634048462,0
+individual weight-related behaviour,sociocultural ideal bmi,0.576497495174408,0
+group-level normal bmi,individual body weight perception,0.5779448747634888,0
+basal metabolic rate,weight gain rate,0.579203724861145,0
+bmi,weight gain rate,0.5802977085113525,0
+body weight perception,group-level bmi,0.590273380279541,0
+body weight perception,impact of healthy bmi on individual ideal bmi,0.5913770198822021,0
+sociocultural ideal bmi,weight,0.591486394405365,0
+body weight perception,discrepancy between bmi and individual ideal bmi,0.5942493677139282,0
+group-level bmi,physical activity level,0.5991779565811157,0
+individual body weight perception,weight loss rate,0.6000668406486511,0
+impact of healthy bmi on individual ideal bmi,weight gain rate,0.6011523604393005,0

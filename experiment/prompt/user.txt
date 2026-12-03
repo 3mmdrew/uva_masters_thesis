@@ -1,0 +1,36 @@
+TASK
+Read the scientific document below and extract the causal loop diagram that it describes or states.
+
+DEFINITIONS
+- A causal loop diagram consists of variables and signed, directed causal links between them.
+- A variable is a quantity or condition that can increase or decrease, such as "traffic congestion", "fuel price" or "use of public transport".
+- A link "A -> B" means that a change in A causes a change in B.
+- Polarity "+": if A increases, B is higher than it would otherwise have been; if A decreases, B is lower than it would otherwise have been, all else being equal.
+- Polarity "-": if A increases, B is lower than it would otherwise have been; if A decreases, B is higher than it would otherwise have been, all else being equal.
+- Links may form feedback loops. Do not list loops; list only the links.
+
+RULES
+1. Include a link only if the document states or clearly describes it. Do not add links from general knowledge, even if they seem plausible.
+2. Name each variable as a short noun phrase for a quantity or condition. Do not put direction words such as "increased", "reduced", "more", "less", "high" or "low" in a variable name; direction belongs in the polarity.
+3. Use one label per concept. If the document uses several names for the same concept, choose one and use it consistently.
+4. The "source" and "target" of every link must be exactly the label of a variable in your "variables" list. Every variable must take part in at least one link.
+5. Give each ordered pair of variables at most one link, and do not link a variable to itself.
+6. Do not describe stocks, flows, delays, loop dominance, behaviour over time or interventions. Report only variables and signed links.
+7. Include every link the document supports.
+
+OUTPUT
+Return a single JSON object with this structure and nothing else:
+{
+  "variables": [{"label": "<variable name>"}],
+  "links": [
+    {"source": "<variable label>", "target": "<variable label>", "polarity": "+" or "-"}
+  ]
+}
+
+DOCUMENT
+<<<
+{DOCUMENT}
+>>>
+
+REMINDER
+Extract the causal loop diagram from the document above. Include only links the document supports, use the polarity definitions given, and return only the JSON object.

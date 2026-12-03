@@ -1,0 +1,188 @@
+raw,normalised,flip,count,cluster,canonical
+Substance Matrix Mate-Q,substance matrix mate-q,0,8,0,substance matrix mate-q
+Substance Matrix Mate-Q (SMQ),substance matrix mate-q,0,4,0,substance matrix mate-q
+Sleep disturbance,sleep disturbance,0,2757,1,sleep disturbance
+Pittsburgh sleep quality index (PSQI),sleep disturbance,0,12,1,sleep disturbance
+Pittsburgh sleep quality index,sleep disturbance,0,8,1,sleep disturbance
+Social functioning,social functioning,0,2,2,social functioning
+Rumination,rumination,0,1142,3,rumination
+Cognitive emotion regulation questionnaire – rumination subscale (CERQ-R),rumination,0,56,3,rumination
+Cognitive emotion regulation (rumination),rumination,0,22,3,rumination
+Cognitive emotion regulation questionnaire – rumination subscale,rumination,0,7,3,rumination
+CERQ-R,rumination,0,5,3,rumination
+Cognitive emotion regulation questionnaire - rumination subscale,rumination,0,1,3,rumination
+Cognitive emotion regulation questionnaire - rumination subscale (CERQ-R),rumination,0,1,3,rumination
+Sex,sex,0,28,4,sex
+Social,social,0,20,5,social
+Social variables,social,0,9,5,social
+Social = Red,social,0,6,5,social
+Social factors,social,0,3,5,social
+Mindfulness,mindfulness,0,2678,6,mindfulness
+Five facet mindfulness questionnaire,mindfulness,0,9,6,mindfulness
+Five facet mindfulness questionnaire (FFMQ),mindfulness,0,3,6,mindfulness
+Prosocial behavior,prosocial behavior,0,2632,7,prosocial behavior
+Public goods game (PGG),prosocial behavior,0,20,7,prosocial behavior
+Public goods game,prosocial behavior,0,17,7,prosocial behavior
+Public goods game (PGG) contribution,prosocial behavior,0,9,7,prosocial behavior
+Prosocail behavior,prosocial behavior,0,8,7,prosocial behavior
+Prosocia behavior,prosocial behavior,0,8,7,prosocial behavior
+Prosocia lbehavior,prosocial behavior,0,2,7,prosocial behavior
+Prososcial behavior,prosocial behavior,0,1,7,prosocial behavior
+Prospective behavior,prosocial behavior,0,1,7,prosocial behavior
+Proinflammatory processes,proinflammatory processe,0,2757,8,proinflammatory processe
+Proinflammatory cytokines,proinflammatory processe,0,30,8,proinflammatory processe
+Tumor Necrosis Factor alpha (TNF-alpha),proinflammatory processe,0,25,8,proinflammatory processe
+Interleukin 6 (IL-6),proinflammatory processe,0,9,8,proinflammatory processe
+Interleukin 6,proinflammatory processe,0,7,8,proinflammatory processe
+Tumor Necrosis Factor alpha,proinflammatory processe,0,7,8,proinflammatory processe
+TNF-alpha,proinflammatory processe,0,4,8,proinflammatory processe
+IL-6,proinflammatory processe,0,3,8,proinflammatory processe
+Perinflammatory processes,proinflammatory processe,0,1,8,proinflammatory processe
+Proinflammatory processes (lag 1),proinflammatory processe,0,1,8,proinflammatory processe
+"Tumor Necrosis Factor alpha (TNF-alpha), Interleukin 6 (IL-6)",proinflammatory processe,0,1,8,proinflammatory processe
+Psychological,psychological,0,19,9,psychological
+Psychological variables,psychological,0,9,9,psychological
+Psychological = Light blue,psychological,0,6,9,psychological
+Psychological factors,psychological,0,3,9,psychological
+Cognitive factors,cognitive factor,0,1,10,cognitive factor
+Smoking,smoking,0,1351,11,smoking
+Physical inactivity,physical inactivity,0,1157,12,physical inactivity
+Sedentary behavior questionnaire,physical inactivity,0,8,12,physical inactivity
+Sedentary behavior questionnaire (SBQ),physical inactivity,0,2,12,physical inactivity
+Sedentary behavior,physical inactivity,0,1,12,physical inactivity
+Country of birth,country of birth,0,23,13,country of birth
+Biological,biological,0,19,14,biological
+Biological = Yellow,biological,0,6,14,biological
+Biological variables,biological,0,6,14,biological
+Biological factors,biological,0,3,14,biological
+Body mass index,body mass index,0,2733,15,body mass index
+Body mass index (BMI),body mass index,0,3,15,body mass index
+Perceived stress,perceived stress,0,2757,16,perceived stress
+Perceived stress scale,perceived stress,0,8,16,perceived stress
+Perceived stress scale (PSS),perceived stress,0,1,16,perceived stress
+Depressive symptoms,depressive symptom,0,2757,17,depressive symptom
+Self-report inventory of depressive symptomatology,depressive symptom,0,7,17,depressive symptom
+Self-report inventory of depressive symptomatology (IDS-SR),depressive symptom,0,1,17,depressive symptom
+Loneliness,loneliness,0,2757,18,loneliness
+UCLA loneliness scale,loneliness,0,8,18,loneliness
+UCLA loneliness scale (UCLS),loneliness,0,1,18,loneliness
+Highest completed education level,education level,0,23,19,education level
+Education,education level,0,4,19,education level
+Education level,education level,0,3,19,education level
+Perceived social support,perceived social support,0,2750,20,perceived social support
+Social support,perceived social support,0,9,20,perceived social support
+Multi-dimensional scale of perceived social support,perceived social support,0,8,20,perceived social support
+Multi-dimensional scale of perceived social support (MSPSS),perceived social support,0,2,20,perceived social support
+Anti-inflammatory processes,anti-inflammatory processe,0,2734,21,anti-inflammatory processe
+Interleukin 10 (IL-10),anti-inflammatory processe,0,43,21,anti-inflammatory processe
+Interleukin 10,anti-inflammatory processe,0,7,21,anti-inflammatory processe
+IL-10,anti-inflammatory processe,0,5,21,anti-inflammatory processe
+Anti-inflammatory cytokines,anti-inflammatory processe,0,1,21,anti-inflammatory processe
+Anti-inflammatory processes (lag 1),anti-inflammatory processe,0,1,21,anti-inflammatory processe
+Behavioral,behavioral,0,19,22,behavioral
+Behavioral = Dark blue,behavioral,0,6,22,behavioral
+Behavioral variables,behavioral,0,5,22,behavioral
+Behavioral factors,behavioral,0,2,22,behavioral
+Daily hassles,daily hassle,0,2750,23,daily hassle
+Daily hassles scale,daily hassle,0,8,23,daily hassle
+Daily hassles scale (DH),daily hassle,0,2,23,daily hassle
+Daily hassles (lag 1),daily hassle,0,1,23,daily hassle
+Anti-inflammatory processes -> Loneliness,anti-inflammatory processes - loneliness,0,1,24,anti-inflammatory processes - loneliness
+Anti-inflammatory processes -> Proinflammatory processes,anti-inflammatory processes - proinflammatory processe,0,5,25,anti-inflammatory processes - proinflammatory processe
+Anti-inflammatory processes → Anti-inflammatory processes,anti-inflammatory processes anti-inflammatory processe,0,1,26,anti-inflammatory processes anti-inflammatory processe
+Anti-inflammatory processes → Depressive symptoms,anti-inflammatory processes depressive symptom,0,1,27,anti-inflammatory processes depressive symptom
+Anti-inflammatory processes → Loneliness,anti-inflammatory processes loneliness,0,2,28,anti-inflammatory processes loneliness
+Anti-inflammatory processes o-o Proinflammatory processes,anti-inflammatory processes o-o proinflammatory processe,0,6,29,anti-inflammatory processes o-o proinflammatory processe
+Anti-inflammatory processes → Perceived stress,anti-inflammatory processes perceived stress,0,1,30,anti-inflammatory processes perceived stress
+Anti-inflammatory processes → Proinflammatory processes,anti-inflammatory processes proinflammatory processe,0,19,31,anti-inflammatory processes proinflammatory processe
+Anti-inflammatory processes → Proinflammatory processes (undirected),anti-inflammatory processes proinflammatory processe,0,1,31,anti-inflammatory processes proinflammatory processe
+Anti-inflammatory processes → Prosocial behavior,anti-inflammatory processes prosocial behavior,0,1,32,anti-inflammatory processes prosocial behavior
+Anti-inflammatory processes → Sleep disturbance,anti-inflammatory processes sleep disturbance,0,1,33,anti-inflammatory processes sleep disturbance
+Body mass index -> Perceived social support,body mass index - perceived social support,0,5,34,body mass index - perceived social support
+Body mass index o-o Perceived social support,body mass index o-o perceived social support,0,7,35,body mass index o-o perceived social support
+Body mass index → Perceived social support,body mass index perceived social support,0,18,36,body mass index perceived social support
+Body mass index → Prosocial behavior,body mass index prosocial behavior,0,1,37,body mass index prosocial behavior
+Daily hassles -> Perceived stress,daily hassles - perceived stress,0,1,38,daily hassles - perceived stress
+Daily hassles -> Sleep disturbance,daily hassles - sleep disturbance,0,5,39,daily hassles - sleep disturbance
+Daily hassles → Depressive symptoms,daily hassles depressive symptom,0,3,40,daily hassles depressive symptom
+Daily hassles o-o Perceived stress,daily hassles o-o perceived stress,0,9,41,daily hassles o-o perceived stress
+Daily hassles → Perceived stress,daily hassles perceived stress,0,7,42,daily hassles perceived stress
+Daily hassles → Sleep disturbance,daily hassles sleep disturbance,0,20,43,daily hassles sleep disturbance
+Depressive symptoms -> Loneliness,depressive symptoms - loneliness,0,3,44,depressive symptoms - loneliness
+Depressive symptoms -> Perceived stress,depressive symptoms - perceived stress,0,4,45,depressive symptoms - perceived stress
+Depressive symptoms → Anti-inflammatory processes,depressive symptoms anti-inflammatory processe,0,1,46,depressive symptoms anti-inflammatory processe
+Depressive symptoms → Daily hassles,depressive symptoms daily hassle,0,1,47,depressive symptoms daily hassle
+Depressive symptoms → Loneliness,depressive symptoms loneliness,0,13,48,depressive symptoms loneliness
+Depressive symptoms o-o Loneliness,depressive symptoms o-o loneliness,0,7,49,depressive symptoms o-o loneliness
+Depressive symptoms → Perceived social support,depressive symptoms perceived social support,0,3,50,depressive symptoms perceived social support
+Depressive symptoms → Perceived stress,depressive symptoms perceived stress,0,18,51,depressive symptoms perceived stress
+Depressive symptoms → Proinflammatory processes,depressive symptoms proinflammatory processe,0,5,52,depressive symptoms proinflammatory processe
+Depressive symptoms → Prosocial behavior,depressive symptoms prosocial behavior,0,2,53,depressive symptoms prosocial behavior
+Depressive symptoms → Sleep disturbance,depressive symptoms sleep disturbance,0,5,54,depressive symptoms sleep disturbance
+Loneliness -> Perceived social support,loneliness - perceived social support,0,4,55,loneliness - perceived social support
+Loneliness -> Proinflammatory processes,loneliness - proinflammatory processe,0,2,56,loneliness - proinflammatory processe
+Loneliness → Depressive symptoms,loneliness depressive symptom,0,1,57,loneliness depressive symptom
+Loneliness o-o Perceived social support,loneliness o-o perceived social support,0,7,58,loneliness o-o perceived social support
+Loneliness → Perceived social support,loneliness perceived social support,0,15,59,loneliness perceived social support
+Loneliness → Proinflammatory processes,loneliness proinflammatory processe,0,8,60,loneliness proinflammatory processe
+Mindfulness -> Loneliness,mindfulness - loneliness,0,3,61,mindfulness - loneliness
+Mindfulness → Anti-inflammatory processes,mindfulness anti-inflammatory processe,0,1,62,mindfulness anti-inflammatory processe
+Mindfulness → Body mass index,mindfulness body mass index,0,1,63,mindfulness body mass index
+Mindfulness → Loneliness,mindfulness loneliness,0,6,64,mindfulness loneliness
+Mindfulness o-o Loneliness,mindfulness o-o loneliness,0,4,65,mindfulness o-o loneliness
+Mindfulness → Perceived social support,mindfulness perceived social support,0,1,66,mindfulness perceived social support
+Mindfulness → Proinflammatory processes,mindfulness proinflammatory processe,0,1,67,mindfulness proinflammatory processe
+Mindfulness → Prosocial behavior,mindfulness prosocial behavior,0,1,68,mindfulness prosocial behavior
+Perceived social support → Body mass index,perceived social support body mass index,0,1,69,perceived social support body mass index
+Perceived social support → Loneliness,perceived social support loneliness,0,1,70,perceived social support loneliness
+Perceived social support → Prosocial behavior,perceived social support prosocial behavior,0,2,71,perceived social support prosocial behavior
+Perceived stress -> Depressive symptoms,perceived stress - depressive symptom,0,4,72,perceived stress - depressive symptom
+Perceived stress -> Mindfulness,perceived stress - mindfulness,0,3,73,perceived stress - mindfulness
+Perceived stress -> Sleep disturbance,perceived stress - sleep disturbance,0,5,74,perceived stress - sleep disturbance
+Perceived stress → Anti-inflammatory processes,perceived stress anti-inflammatory processe,0,1,75,perceived stress anti-inflammatory processe
+Perceived stress → Daily hassles,perceived stress daily hassle,0,1,76,perceived stress daily hassle
+Perceived stress → Depressive symptoms,perceived stress depressive symptom,0,17,77,perceived stress depressive symptom
+Perceived stress → Loneliness,perceived stress loneliness,0,3,78,perceived stress loneliness
+Perceived stress → Mindfulness,perceived stress mindfulness,0,14,79,perceived stress mindfulness
+Perceived stress o-o Depressive symptoms,perceived stress o-o depressive symptom,0,7,80,perceived stress o-o depressive symptom
+Perceived stress o-o Mindfulness,perceived stress o-o mindfulness,0,7,81,perceived stress o-o mindfulness
+Perceived stress → Perceived social support,perceived stress perceived social support,0,1,82,perceived stress perceived social support
+Perceived stress → Proinflammatory processes,perceived stress proinflammatory processe,0,4,83,perceived stress proinflammatory processe
+Perceived stress → Prosocial behavior,perceived stress prosocial behavior,0,1,84,perceived stress prosocial behavior
+Perceived stress → Sleep disturbance,perceived stress sleep disturbance,0,17,85,perceived stress sleep disturbance
+Proinflammatory processes -> Anti-inflammatory processes,proinflammatory processes - anti-inflammatory processe,0,2,86,proinflammatory processes - anti-inflammatory processe
+Proinflammatory processes -> Loneliness,proinflammatory processes - loneliness,0,4,87,proinflammatory processes - loneliness
+Proinflammatory processes -> Proinflammatory processes (lag 1),proinflammatory processes - proinflammatory processe,0,1,88,proinflammatory processes - proinflammatory processe
+Proinflammatory processes → Anti-inflammatory processes,proinflammatory processes anti-inflammatory processe,0,10,89,proinflammatory processes anti-inflammatory processe
+Proinflammatory processes → Depressive symptoms,proinflammatory processes depressive symptom,0,2,90,proinflammatory processes depressive symptom
+Proinflammatory processes → Loneliness,proinflammatory processes loneliness,0,16,91,proinflammatory processes loneliness
+Proinflammatory processes o-o Anti-inflammatory processes,proinflammatory processes o-o anti-inflammatory processe,0,1,92,proinflammatory processes o-o anti-inflammatory processe
+Proinflammatory processes → Perceived stress,proinflammatory processes perceived stress,0,6,93,proinflammatory processes perceived stress
+Proinflammatory processes → Proinflammatory cytokines,proinflammatory processes proinflammatory cytokine,0,1,94,proinflammatory processes proinflammatory cytokine
+Proinflammatory processes → Proinflammatory processes,proinflammatory processes proinflammatory processe,0,3,95,proinflammatory processes proinflammatory processe
+Proinflammatory processes → Prosocial behavior,proinflammatory processes prosocial behavior,0,1,96,proinflammatory processes prosocial behavior
+Proinflammatory processes → Sleep disturbance,proinflammatory processes sleep disturbance,0,1,97,proinflammatory processes sleep disturbance
+Prosocial behavior → Anti-inflammatory processes,prosocial behavior anti-inflammatory processe,0,2,98,prosocial behavior anti-inflammatory processe
+Prosocial behavior → Body mass index,prosocial behavior body mass index,0,2,99,prosocial behavior body mass index
+Prosocial behavior → Loneliness,prosocial behavior loneliness,0,2,100,prosocial behavior loneliness
+Prosocial behavior → Mindfulness,prosocial behavior mindfulness,0,2,101,prosocial behavior mindfulness
+Prosocial behavior → Perceived social support,prosocial behavior perceived social support,0,2,102,prosocial behavior perceived social support
+Prosocial behavior → Perceived stress,prosocial behavior perceived stress,0,1,103,prosocial behavior perceived stress
+Prosocial behavior → Physical inactivity,prosocial behavior physical inactivity,0,1,104,prosocial behavior physical inactivity
+Prosocial behavior → Proinflammatory processes,prosocial behavior proinflammatory processe,0,2,105,prosocial behavior proinflammatory processe
+Prosocial behavior → Sleep disturbance,prosocial behavior sleep disturbance,0,1,106,prosocial behavior sleep disturbance
+Sleep disturbance -> Daily hassles,sleep disturbance - daily hassle,0,4,107,sleep disturbance - daily hassle
+Sleep disturbance -> Depressive symptoms,sleep disturbance - depressive symptom,0,3,108,sleep disturbance - depressive symptom
+Sleep disturbance -> Prosocial behavior,sleep disturbance - prosocial behavior,0,5,109,sleep disturbance - prosocial behavior
+Sleep disturbance → Anti-inflammatory processes,sleep disturbance anti-inflammatory processe,0,1,110,sleep disturbance anti-inflammatory processe
+Sleep disturbance → Daily hassles,sleep disturbance daily hassle,0,12,111,sleep disturbance daily hassle
+Sleep disturbance → Depressive symptoms,sleep disturbance depressive symptom,0,16,112,sleep disturbance depressive symptom
+Sleep disturbance → Loneliness,sleep disturbance loneliness,0,1,113,sleep disturbance loneliness
+Sleep disturbance o-o Daily hassles,sleep disturbance o-o daily hassle,0,7,114,sleep disturbance o-o daily hassle
+Sleep disturbance o-o Depressive symptoms,sleep disturbance o-o depressive symptom,0,7,115,sleep disturbance o-o depressive symptom
+Sleep disturbance o-o Prosocial behavior,sleep disturbance o-o prosocial behavior,0,7,116,sleep disturbance o-o prosocial behavior
+Sleep disturbance → Perceived social support,sleep disturbance perceived social support,0,2,117,sleep disturbance perceived social support
+Sleep disturbance → Perceived stress,sleep disturbance perceived stress,0,3,118,sleep disturbance perceived stress
+Sleep disturbance → Proinflammatory processes,sleep disturbance proinflammatory processe,0,2,119,sleep disturbance proinflammatory processe
+Sleep disturbance → Prosocial behavior,sleep disturbance prosocial behavior,0,18,120,sleep disturbance prosocial behavior
+Smoking → Sleep disturbance,smoking sleep disturbance,0,1,121,smoking sleep disturbance

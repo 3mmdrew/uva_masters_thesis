@@ -1,0 +1,115 @@
+document,source,target,polarity,tier,line,quote,note
+social_norms,Group-level BMI,Norm BMI,+,A1,29,which in turn drives up the norm (CL2),
+social_norms,Socio-cultural Ideal BMI,Norm BMI,+,A2,121,"We define Norm as the average between a group's MedBMI (median BMI), representing group-level BMI, and the respective individual's initial value for SCIB (sociocultural ideal BMI) (Equation 10)","direction in words at line 29 (CL3, 'also affects the norm'); average of two terms, so +"
+social_norms,Norm BMI,Individual Ideal BMI,+,A2,129,IIB is a weighted average of HB and Norm where Impact HBonIIB determines the relative weight of each,"direction in words at line 29 (CL4, 'driven both by the norm'); weighted average, so +"
+social_norms,Healthy BMI,Individual Ideal BMI,+,A2,129,IIB is a weighted average of HB and Norm where Impact HBonIIB determines the relative weight of each,"direction in words at line 29 (CL5); weighted average, so +"
+social_norms,Individual Ideal BMI,Total Daily Energy Intake (TDEI),+,A1,29,an increase in individual ideal BMI increases food intake (total daily energy intake (TDEI)) (CL6),
+social_norms,Total Daily Energy Intake (TDEI),Body Mass Index (BMI),+,A1,29,which then increases BMI (CL7),
+social_norms,Individual Ideal BMI,Physical Activity Level,-,A1,29,this increase in individual ideal BMI causes a decrease in physical activity level (PAL) (CL8),
+social_norms,Physical Activity Level,Total Daily Energy Expenditure (TDEE),+,A1,29,and consequently in total daily energy expenditure (TDEE) (CL9),a decrease in PAL gives a decrease in TDEE
+social_norms,Total Daily Energy Expenditure (TDEE),Body Mass Index (BMI),-,A1,29,which similarly increases BMI (CL10),a decrease in TDEE increases BMI
+social_norms,Body Mass Index (BMI),Basal Metabolic Rate,+,A1,29,which increases as BMI increases (CL11),
+social_norms,Basal Metabolic Rate,Total Daily Energy Expenditure (TDEE),+,A2,98,PAL has no unit: It is expressed as TDEE/BMR (see Appendix S1.3),"direction in words at line 29 (CL12, 'TDEE is also influenced by BMR'); TDEE = PAL x BMR, so +; also B1 parity (CL10 -, CL11 +, B1 balancing)"
+social_norms,Body Mass Index (BMI),Group-level BMI,+,A1,29,an increase in individual BMI increases group-level BMI (CL1),
+depressive_symptoms,Daily hassles (HS),Perceived stress (PSS),+,A1,108,heightened Perceived stress due to Daily hassles can lead to Depressive symptoms,also Table 2 row o-o +0.58 (line 72)
+depressive_symptoms,Perceived stress (PSS),Sleep disturbance (PSQI),+,A1,108,Perceived stress and Depressive symptoms can both cause Sleep disturbances,direction also named at lines 58 and 98; 'cause' a disturbance read as +
+depressive_symptoms,Sleep disturbance (PSQI),Depressive symptoms (IDS-SR),+,A2,73,Sleep disturbance | o-o | Depressive symptoms | +0.26,direction at line 98 ('the indirect pathway Sleep disturbance -> Depressive symptoms -> Perceived stress')
+depressive_symptoms,Perceived stress (PSS),Depressive symptoms (IDS-SR),+,A1,108,heightened Perceived stress due to Daily hassles can lead to Depressive symptoms,also Table 2 row o-o +0.50 (line 75)
+depressive_symptoms,Mindfulness (FFMQ),Perceived stress (PSS),-,C2,,,Mindfulness -> Perceived stress appears in no sentence or table row; Figs. 2/3/5 only
+depressive_symptoms,Rumination (CERQ-R),Perceived stress (PSS),+,C2,,,Rumination appears only in Table 1
+depressive_symptoms,Rumination (CERQ-R),Depressive symptoms (IDS-SR),+,C2,,,Rumination appears only in Table 1
+depressive_symptoms,Perceived social support (MSPSS),Body mass index (BMI),-,B1,106,the reinforcing feedback loop between Body mass index and Perceived social support (RD9) was introduced after causal discovery,two-variable loop RD9 implies the back link; reinforcing with BMI -> PSS negative (line 81) gives -
+depressive_symptoms,Perceived social support (MSPSS),Perceived stress (PSS),-,C2,,,not in any sentence or table row
+depressive_symptoms,Perceived social support (MSPSS),Loneliness (UCLS),-,C2,,,"only the reverse direction is in the text, and it is rejected (line 96); see traps"
+depressive_symptoms,Perceived social support (MSPSS),Depressive symptoms (IDS-SR),-,C2,,,not in any sentence or table row
+depressive_symptoms,Depressive symptoms (IDS-SR),Loneliness (UCLS),+,A2,84,Depressive symptoms ->+0.12 Loneliness,Table 2 note; also row o-o +0.12 (line 74) and loop RD4 (line 108)
+depressive_symptoms,Loneliness (UCLS),Depressive symptoms (IDS-SR),+,A2,84,Loneliness ->+0.27 Depressive symptoms,Table 2 note
+depressive_symptoms,Loneliness (UCLS),Prosocial behavior (PGG),+,C2,,,Loneliness -> Prosocial behavior appears nowhere; gold sign itself is a figure+supplement correction
+depressive_symptoms,Prosocial behavior (PGG),Loneliness (UCLS),-,C2,,,not in any sentence or table row
+depressive_symptoms,Depressive symptoms (IDS-SR),Physical inactivity (SBQ),+,C2,,,Physical inactivity appears only in Table 1
+depressive_symptoms,Physical inactivity (SBQ),Body mass index (BMI),+,C2,,,Physical inactivity appears only in Table 1
+depressive_symptoms,Body mass index (BMI),Sleep disturbance (PSQI),+,B2,108,biological pathways linking Body Mass Index to Perceived social support (RD9) and Sleep disturbance (RD1),"two-variable loop RD1 implies both links; reinforcing fixes only that both signs are equal, neither is stated"
+depressive_symptoms,Body mass index (BMI),Proinflammatory processes (TNF-alpha and IL-6),+,C2,,,not in any sentence or table row
+depressive_symptoms,Proinflammatory processes (TNF-alpha and IL-6),Anti-inflammatory processes (IL-10),+,A2,84,"Given the positive polarity, the domain experts assumed J-PCMCI+ found the wrong direction for the link Proinflammatory processes -> Anti-inflammatory processes",direction also at line 96; sign + from the row +0.63 (line 78) read in the stated direction
+depressive_symptoms,Proinflammatory processes (TNF-alpha and IL-6),Depressive symptoms (IDS-SR),+,B2,108,short reinforcing feedback loops between Depressive symptoms and Proinflammatory processes (RD5),two-variable loop implies both links; neither sign stated
+depressive_symptoms,Depressive symptoms (IDS-SR),Proinflammatory processes (TNF-alpha and IL-6),+,B2,108,short reinforcing feedback loops between Depressive symptoms and Proinflammatory processes (RD5),two-variable loop implies both links; neither sign stated
+depressive_symptoms,Smoking (SMQ),Proinflammatory processes (TNF-alpha and IL-6),+,C2,,,Smoking appears only in Table 1
+depressive_symptoms,Anti-inflammatory processes (IL-10),Proinflammatory processes (TNF-alpha and IL-6),-,A2,71,Anti-inflammatory processes | ->t + 1 | Proinflammatory processes | -0.46,directed table row
+depressive_symptoms,Sleep disturbance (PSQI),Prosocial behavior (PGG),-,A2,83,Sleep disturbance | -> | Prosocial behavior | -0.04,"directed table row, added"
+depressive_symptoms,Sleep disturbance (PSQI),Body mass index (BMI),+,B2,108,biological pathways linking Body Mass Index to Perceived social support (RD9) and Sleep disturbance (RD1),see link 17
+depressive_symptoms,Physical inactivity (SBQ),Proinflammatory processes (TNF-alpha and IL-6),+,C2,,,Physical inactivity appears only in Table 1
+depressive_symptoms,Perceived stress (PSS),Proinflammatory processes (TNF-alpha and IL-6),+,B2,106,the reinforcing feedback loop between Perceived stress and Proinflammatory processes (RD6) was removed after the literature review,borderline: direction only by inference (RD6 existed; line 58 removes only Proinflammatory -> Perceived stress); no sign
+depressive_symptoms,Loneliness (UCLS),Proinflammatory processes (TNF-alpha and IL-6),+,B2,58,leading to the change of Proinflammatory processes -> Loneliness into Loneliness -> Proinflammatory processes,"direction stated; no sign; the Discussion (line 108) states the reverse direction, see traps"
+depressive_symptoms,Proinflammatory processes (TNF-alpha and IL-6),Sleep disturbance (PSQI),+,C2,,,not in any sentence or table row
+depressive_symptoms,Sleep disturbance (PSQI),Daily hassles (HS),+,A1,108,"which, in turn, can worsen (the experience of) Daily hassles",also directed table row +0.16 (line 77)
+depressive_symptoms,Perceived stress (PSS),Mindfulness (FFMQ),-,A2,82,Perceived stress | -> | Mindfulness | -0.18,"directed table row, added"
+depressive_symptoms,Body mass index (BMI),Perceived social support (MSPSS),-,A2,81,Body mass index | -> | Perceived social support | -0.46,"directed table row, added; named at line 106"
+depressive_symptoms,Mindfulness (FFMQ),Loneliness (UCLS),-,A2,79,Mindfulness | -> | Loneliness | -0.13,"directed table row, added"
+depressive_symptoms,Depressive symptoms (IDS-SR),Perceived stress (PSS),+,A2,84,Depressive symptoms ->+0.41 Perceived stress,Table 2 note; direction also at lines 58 and 98
+depressive_symptoms,Depressive symptoms (IDS-SR),Sleep disturbance (PSQI),+,A1,108,Perceived stress and Depressive symptoms can both cause Sleep disturbances,addition named at line 94; 'cause' a disturbance read as +
+emergency_department,Acute event,Acute care demand leading to an ED visit,+,A1,99,Its direct increasing effect on older persons' ED visits,
+emergency_department,Acute event,Frailty,+,A1,119,"A rise of 'acute event' had a direct increasing effect on older persons' ED visits, but also an increasing effect on 'frailty' and on 'functioning of the healthcare professional'",
+emergency_department,Acute event,Functioning of healthcare professionals,+,A1,119,"A rise of 'acute event' had a direct increasing effect on older persons' ED visits, but also an increasing effect on 'frailty' and on 'functioning of the healthcare professional'",
+emergency_department,Frailty,Acute care demand leading to an ED visit,+,A1,123,A rise of 'frailty' had a direct increasing effect on older persons' ED visits,
+emergency_department,Frailty,Acute event,+,A1,123,but also an increasing effect on 'acute event',
+emergency_department,Frailty,Availability of alternatives for ED,-,A1,123,and a decreasing effect on 'availability of alternatives for the ED',
+emergency_department,Frailty,Functioning of healthcare professionals,-,A1,123,as well as a decreasing effect on 'functioning of the healthcare professional',
+emergency_department,Frailty,Informal care,+,C1,143,'frailty' and its effect on the system can be balanced by good informal care,loops B4-B6 are named but their members are in Appendix 5; the pair is never stated in this direction
+emergency_department,Frailty,Incorrect use of medication,+,C2,,,not in any sentence; the gold sign itself is a figure-only correction
+emergency_department,Availability of alternatives for ED,Acute care demand leading to an ED visit,-,A1,111,Its direct decreasing effect on older persons' ED visits,
+emergency_department,Availability of alternatives for ED,Acute event,-,A1,135,but also a decreasing effect on 'acute event' and 'frailty',
+emergency_department,Availability of alternatives for ED,Frailty,-,A1,135,but also a decreasing effect on 'acute event' and 'frailty',
+emergency_department,Availability of alternatives for ED,Functioning of healthcare professionals,+,A1,135,as well as an increasing effect on 'functioning of the healthcare professional',
+emergency_department,Functioning of healthcare professionals,Acute care demand leading to an ED visit,-,A1,127,A rise of 'functioning of the healthcare professional' had a direct decreasing effect on older persons' ED visits,
+emergency_department,Functioning of healthcare professionals,Acute event,-,A1,127,but also a decreasing effect on 'acute events' and 'frailty',
+emergency_department,Functioning of healthcare professionals,Frailty,-,A1,127,but also a decreasing effect on 'acute events' and 'frailty',
+emergency_department,Functioning of healthcare professionals,Availability of alternatives for ED,+,A1,127,as well as an increasing effect on 'availability of alternatives for the ED',
+emergency_department,Functioning of healthcare professionals,Knowledge,+,C1,151,"the reinforcing effect of the feedback loops involving 'knowledge' and 'time', can be used to boost 'healthcare professional functioning'",loop members are in Appendix 5; the pair is never stated in this direction
+emergency_department,Acute care demand leading to an ED visit,Time,-,C2,,,not in any sentence
+emergency_department,Acute care demand leading to an ED visit,Capacity,-,C2,,,not in any sentence
+emergency_department,Incorrect use of medication,Acute event,+,B2,99,"Only one secondary factor was found an important contributing factor for 'acute event', 'incorrect use of medication'","contributing factor: direction, no sign"
+emergency_department,Health literacy,Frailty,-,B2,103,"Six secondary factors were found important contributing factors for 'frailty', including health literacy, healthcare avoidance behavior, cognitive disorder, multi-morbidity and informal care","contributing factor: direction, no sign"
+emergency_department,Health literacy,Incorrect use of medication,-,C2,,,not in any sentence
+emergency_department,Healthcare avoidance,Frailty,+,A1,103,"healthcare avoidance behavior (secondary factor), for example, can be a result of an anxiety disorder (tertiary factor), which results in more 'frailty'",
+emergency_department,Healthcare avoidance,Multi-morbidity,+,C2,,,not in any sentence
+emergency_department,Cognitive disorder,Frailty,+,B2,103,"Six secondary factors were found important contributing factors for 'frailty', including health literacy, healthcare avoidance behavior, cognitive disorder, multi-morbidity and informal care","contributing factor: direction, no sign"
+emergency_department,Cognitive disorder,Health literacy,-,C2,,,not in any sentence
+emergency_department,Cognitive disorder,Healthy lifestyle,-,C2,,,not in any sentence
+emergency_department,Cognitive disorder,Therapy compliance,-,C2,,,not in any sentence
+emergency_department,Multi-morbidity,Frailty,+,B2,103,"Six secondary factors were found important contributing factors for 'frailty', including health literacy, healthcare avoidance behavior, cognitive disorder, multi-morbidity and informal care","contributing factor: direction, no sign"
+emergency_department,Informal care,Frailty,-,A1,103,"When a strong informal care system (secondary factor) is present, such as an involved family, further deterioration of frailty can be prevented",also 'reducing frailty' at line 161
+emergency_department,Informal care,Healthcare avoidance,-,C2,,,not in any sentence
+emergency_department,Informal care,Therapy compliance,+,A1,161,"informal care has no direct impact on lowering ED visits, but positively influences the system indirectly in multiple ways, such as by reducing frailty and enhancing therapy adherence",
+emergency_department,Financial barriers,Availability of alternatives for ED,-,B2,111,"Three secondary factors were found important contributing factors for 'Availability of alternatives for the ED' including '24/7 care mentality', 'capacity' and 'financial barriers","contributing factor: direction, no sign"
+emergency_department,Financial barriers,Capacity,-,C2,,,not in any sentence
+emergency_department,Financial barriers,24/7-care mentality,-,C2,,,not in any sentence
+emergency_department,24/7-care mentality,Availability of alternatives for ED,+,B2,111,"Three secondary factors were found important contributing factors for 'Availability of alternatives for the ED' including '24/7 care mentality', 'capacity' and 'financial barriers","contributing factor: direction, no sign"
+emergency_department,24/7-care mentality,Personnel,+,C2,,,not in any sentence; 'personnel' is listed only as a tertiary factor of availability
+emergency_department,Capacity,Availability of alternatives for ED,+,B2,111,"Three secondary factors were found important contributing factors for 'Availability of alternatives for the ED' including '24/7 care mentality', 'capacity' and 'financial barriers","contributing factor: direction, no sign"
+emergency_department,Diagnostic resources,Functioning of healthcare professionals,+,B2,107,"Five secondary factors were found important contributing factors for 'functioning of the healthcare professional' including 'diagnostic resources', 'accessibility of information', 'proactive attitude', 'knowledge' and 'time'","contributing factor: direction, no sign"
+emergency_department,Time,Functioning of healthcare professionals,+,A1,145,'Healthcare professional functioning' can be boosted by providing more time and schooling focused on geriatric medicine,also line 165 (time shortage leads to lower quality of care)
+emergency_department,Time,Proactive attitude,+,C2,,,not in any sentence
+emergency_department,Accessibility of information,Functioning of healthcare professionals,+,B2,107,"Five secondary factors were found important contributing factors for 'functioning of the healthcare professional' including 'diagnostic resources', 'accessibility of information', 'proactive attitude', 'knowledge' and 'time'","contributing factor: direction, no sign"
+emergency_department,Accessibility of information,Time,+,C2,,,not in any sentence
+emergency_department,Knowledge,Functioning of healthcare professionals,+,B2,107,"Five secondary factors were found important contributing factors for 'functioning of the healthcare professional' including 'diagnostic resources', 'accessibility of information', 'proactive attitude', 'knowledge' and 'time'","contributing factor: direction, no sign; 'schooling' at line 145 is not the variable 'knowledge'"
+emergency_department,Knowledge,Proactive attitude,+,C2,,,not in any sentence
+emergency_department,Proactive attitude,Functioning of healthcare professionals,+,B2,107,"Five secondary factors were found important contributing factors for 'functioning of the healthcare professional' including 'diagnostic resources', 'accessibility of information', 'proactive attitude', 'knowledge' and 'time'","contributing factor: direction, no sign"
+emergency_department,Proactive attitude,Knowledge,+,C2,,,not in any sentence
+emergency_department,Language and cultural barriers,Health literacy,-,C1,103,"eleven tertiary factors were identified, including 'language/cultural barriers', 'education level', 'mental disorder', 'financial resources', 'chronic addiction', 'feelings of fear/shame', 'need for autonomy', 'healthy lifestyle', 'therapy compliance', 'size of social network' and 'willingness of social network'",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Education level,Health literacy,+,C1,103,"eleven tertiary factors were identified, including 'language/cultural barriers', 'education level', ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Mental disorder,Health literacy,-,C1,103,"eleven tertiary factors were identified, including ... 'mental disorder' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Mental disorder,Healthcare avoidance,+,A1,103,"healthcare avoidance behavior (secondary factor), for example, can be a result of an anxiety disorder (tertiary factor), which results in more 'frailty'",anxiety disorder read as the variable 'mental disorder'; 'a result of' read as +
+emergency_department,Financial resources,Health literacy,+,C1,103,"eleven tertiary factors were identified, including ... 'financial resources' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Financial resources,Healthcare avoidance,+,B2,161,"Lutz et al. identified that patients' financial resources, substance abuse, loneliness and desire to maintain their independence drive them to seek non-urgent care in the ED [38]. These factors are depicted in the CLD as underlying causes of healthcare avoidance",direction stated; no sign
+emergency_department,Feelings of fear and shame,Healthcare avoidance,+,C1,103,"eleven tertiary factors were identified, including ... 'feelings of fear/shame' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Chronic addiction,Health literacy,-,C1,103,"eleven tertiary factors were identified, including ... 'chronic addiction' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Chronic addiction,Healthcare avoidance,+,B2,161,These factors are depicted in the CLD as underlying causes of healthcare avoidance,substance abuse read as 'chronic addiction'; direction stated; no sign
+emergency_department,Need for autonomy,Healthcare avoidance,+,B2,161,These factors are depicted in the CLD as underlying causes of healthcare avoidance,desire to maintain independence read as 'need for autonomy'; direction stated; no sign
+emergency_department,Healthy lifestyle,Cognitive disorder,-,C1,103,"eleven tertiary factors were identified, including ... 'healthy lifestyle' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Healthy lifestyle,Multi-morbidity,-,C1,103,"eleven tertiary factors were identified, including ... 'healthy lifestyle' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Therapy compliance,Multi-morbidity,-,C1,103,"eleven tertiary factors were identified, including ... 'therapy compliance' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Size of social network,Informal care,+,C1,103,"eleven tertiary factors were identified, including ... 'size of social network' ...",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Willingness of social network,Informal care,+,C1,103,"eleven tertiary factors were identified, including ... 'willingness of social network'",tertiary factors of frailty listed as a group; the pair is never stated
+emergency_department,Organizational structure,24/7-care mentality,+,C1,111,"Three tertiary factors were identified, including 'personnel', 'equipment' and 'organizational structure'",tertiary factors of availability listed as a group; the pair is never stated
+emergency_department,Personnel,Capacity,+,C1,111,"Three tertiary factors were identified, including 'personnel', 'equipment' and 'organizational structure'",tertiary factors of availability listed as a group; the pair is never stated
+emergency_department,Equipment,Capacity,+,C1,111,"Three tertiary factors were identified, including 'personnel', 'equipment' and 'organizational structure'",tertiary factors of availability listed as a group; the pair is never stated

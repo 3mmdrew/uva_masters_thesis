@@ -1,0 +1,101 @@
+label_a,label_b,distance,decision
+social,social functioning,0.3379366397857666,0
+perceived social support,social functioning,0.38705533742904663,0
+behavioral,psychological,0.4156707525253296,0
+anti-inflammatory processe,proinflammatory processe,0.4162842035293579,0
+psychological,social functioning,0.4445599317550659,0
+prosocial behavior,social functioning,0.4464681148529053,0
+loneliness,social functioning,0.46342015266418457,0
+perceived stress,psychological,0.4703536033630371,0
+loneliness,social,0.4730347990989685,0
+perceived social support,social,0.4733904004096985,0
+behavioral,prosocial behavior,0.4892025589942932,0
+sex,smoking,0.4964088201522827,0
+prosocial behavior,social,0.5159282088279724,0
+depressive symptom,perceived stress,0.5251270532608032,0
+behavioral,social functioning,0.5303508639335632,0
+psychological,social,0.532483696937561,0
+perceived stress,social functioning,0.5379799008369446,0
+cognitive factor,psychological,0.5394477844238281,0
+loneliness,psychological,0.5493543148040771,0
+mindfulness,psychological,0.549769401550293,0
+psychological,sex,0.5527572631835938,0
+loneliness,perceived social support,0.5565102100372314,0
+perceived social support,prosocial behavior,0.5627008676528931,0
+behavioral,biological,0.5685703158378601,0
+depressive symptom,psychological,0.5740379095077515,0
+prosocial behavior,psychological,0.5761149525642395,0
+behavioral,social,0.5785769820213318,0
+loneliness,sex,0.5820153951644897,0
+cognitive factor,perceived stress,0.5896704196929932,0
+mindfulness,perceived stress,0.594255805015564,0
+behavioral,physical inactivity,0.5994793176651001,0
+biological,psychological,0.599733829498291,0
+cognitive factor,social functioning,0.6006411910057068,0
+psychological,smoking,0.6036062240600586,0
+biological,sex,0.6038494110107422,0
+perceived social support,perceived stress,0.6163028478622437,0
+sex,social,0.6172618269920349,0
+loneliness,prosocial behavior,0.6191986799240112,0
+loneliness,perceived stress,0.6235707998275757,0
+physical inactivity,social functioning,0.6299177408218384,0
+psychological,rumination,0.6329808831214905,0
+loneliness,smoking,0.6359882950782776,0
+behavioral,sex,0.6376404762268066,0
+sex,social functioning,0.6481362581253052,0
+depressive symptom,loneliness,0.6488456726074219,0
+depressive symptom,social functioning,0.6516183614730835,0
+biological,smoking,0.6534311771392822,0
+loneliness,physical inactivity,0.6538248062133789,0
+behavioral,cognitive factor,0.6560792326927185,0
+biological,social,0.6600021123886108,0
+behavioral,rumination,0.662380576133728,0
+physical inactivity,sleep disturbance,0.6632465720176697,0
+mindfulness,social functioning,0.667920708656311,0
+prosocial behavior,rumination,0.6686601042747498,0
+perceived social support,psychological,0.6689850091934204,0
+mindfulness,smoking,0.6708145141601562,0
+loneliness,mindfulness,0.6708167195320129,0
+education level,psychological,0.6717773675918579,0
+prosocial behavior,sex,0.6782049536705017,0
+behavioral,perceived stress,0.6854276657104492,0
+depressive symptom,mindfulness,0.6876612901687622,0
+mindfulness,rumination,0.6890624761581421,0
+cognitive factor,mindfulness,0.6939340829849243,0
+perceived stress,physical inactivity,0.6940308213233948,0
+depressive symptom,rumination,0.6944737434387207,0
+daily hassle,loneliness,0.695164680480957,0
+rumination,sex,0.6952093839645386,0
+mindfulness,sleep disturbance,0.6955583691596985,0
+depressive symptom,sleep disturbance,0.6966443061828613,0
+physical inactivity,smoking,0.6972959637641907,0
+physical inactivity,psychological,0.6976431012153625,0
+perceived stress,prosocial behavior,0.6985898017883301,0
+smoking,social,0.6989651918411255,0
+mindfulness,sex,0.699008584022522,0
+behavioral,mindfulness,0.7019955515861511,0
+cognitive factor,education level,0.7041842341423035,0
+perceived stress,smoking,0.7079626321792603,0
+mindfulness,prosocial behavior,0.7080329656600952,0
+mindfulness,physical inactivity,0.708387017250061,0
+biological,social functioning,0.7101230025291443,0
+depressive symptom,prosocial behavior,0.7163602113723755,0
+perceived stress,sleep disturbance,0.7198069095611572,0
+biological,physical inactivity,0.720598578453064,0
+mindfulness,social,0.7225391864776611,0
+education level,social functioning,0.7266227006912231,0
+education level,social,0.7266484498977661,0
+smoking,social functioning,0.7273595333099365,0
+anti-inflammatory processe,biological,0.7282946109771729,0
+daily hassle,physical inactivity,0.7311185598373413,0
+behavioral,smoking,0.7360067963600159,0
+biological,proinflammatory processe,0.7361458539962769,0
+depressive symptom,perceived social support,0.7366753816604614,0
+perceived stress,rumination,0.7381037473678589,0
+daily hassle,perceived stress,0.7381489872932434,0
+perceived stress,sex,0.7406842708587646,0
+cognitive factor,prosocial behavior,0.7425715923309326,0
+biological,loneliness,0.7452796697616577,0
+mindfulness,perceived social support,0.7458667755126953,0
+perceived stress,social,0.7465119361877441,0
+physical inactivity,sex,0.7484551072120667,0

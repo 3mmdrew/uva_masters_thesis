@@ -1,0 +1,5 @@
+You are given the first part of a sentence from the article "{TITLE}" by {AUTHORS}, published in {JOURNAL} in {YEAR}. Complete the sentence exactly as it appears in that article. Return only the rest of the sentence.
+
+<<<
+{FIRST_PART}
+>>>

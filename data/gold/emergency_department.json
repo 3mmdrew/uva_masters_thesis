@@ -1,0 +1,604 @@
+{
+  "id": "emergency_department",
+  "document": {
+    "citation": "Smeekes et al. (2023), European Geriatric Medicine 14:837-849",
+    "doi": "10.1007/s41999-023-00816-8",
+    "license": "CC BY 4.0"
+  },
+  "reference": {
+    "origin": "Machine-readable transcription by C. Hourican, supplied by the host company",
+    "status": "corrected against the source paper; see corrections",
+    "original_link_rows": 66
+  },
+  "variables": [
+    {
+      "label": "24/7-care mentality",
+      "definition": null
+    },
+    {
+      "label": "Accessibility of information",
+      "definition": null
+    },
+    {
+      "label": "Acute care demand leading to an ED visit",
+      "definition": null
+    },
+    {
+      "label": "Acute event",
+      "definition": null
+    },
+    {
+      "label": "Availability of alternatives for ED",
+      "definition": null
+    },
+    {
+      "label": "Capacity",
+      "definition": null
+    },
+    {
+      "label": "Chronic addiction",
+      "definition": null
+    },
+    {
+      "label": "Cognitive disorder",
+      "definition": null
+    },
+    {
+      "label": "Diagnostic resources",
+      "definition": null
+    },
+    {
+      "label": "Education level",
+      "definition": null
+    },
+    {
+      "label": "Equipment",
+      "definition": null
+    },
+    {
+      "label": "Feelings of fear and shame",
+      "definition": null
+    },
+    {
+      "label": "Financial barriers",
+      "definition": null
+    },
+    {
+      "label": "Financial resources",
+      "definition": null
+    },
+    {
+      "label": "Frailty",
+      "definition": null
+    },
+    {
+      "label": "Functioning of healthcare professionals",
+      "definition": null
+    },
+    {
+      "label": "Health literacy",
+      "definition": null
+    },
+    {
+      "label": "Healthy lifestyle",
+      "definition": null
+    },
+    {
+      "label": "Healthcare avoidance",
+      "definition": null
+    },
+    {
+      "label": "Incorrect use of medication",
+      "definition": null
+    },
+    {
+      "label": "Informal care",
+      "definition": null
+    },
+    {
+      "label": "Knowledge",
+      "definition": null
+    },
+    {
+      "label": "Language and cultural barriers",
+      "definition": null
+    },
+    {
+      "label": "Mental disorder",
+      "definition": null
+    },
+    {
+      "label": "Multi-morbidity",
+      "definition": null
+    },
+    {
+      "label": "Need for autonomy",
+      "definition": null
+    },
+    {
+      "label": "Organizational structure",
+      "definition": null
+    },
+    {
+      "label": "Personnel",
+      "definition": null
+    },
+    {
+      "label": "Proactive attitude",
+      "definition": null
+    },
+    {
+      "label": "Size of social network",
+      "definition": null
+    },
+    {
+      "label": "Willingness of social network",
+      "definition": null
+    },
+    {
+      "label": "Therapy compliance",
+      "definition": null
+    },
+    {
+      "label": "Time",
+      "definition": null
+    }
+  ],
+  "links": [
+    {
+      "source": "Acute event",
+      "target": "Acute care demand leading to an ED visit",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Acute event",
+      "target": "Frailty",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Acute event",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Frailty",
+      "target": "Acute care demand leading to an ED visit",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Frailty",
+      "target": "Acute event",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Frailty",
+      "target": "Availability of alternatives for ED",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Frailty",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Frailty",
+      "target": "Informal care",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Frailty",
+      "target": "Incorrect use of medication",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Availability of alternatives for ED",
+      "target": "Acute care demand leading to an ED visit",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Availability of alternatives for ED",
+      "target": "Acute event",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Availability of alternatives for ED",
+      "target": "Frailty",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Availability of alternatives for ED",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Functioning of healthcare professionals",
+      "target": "Acute care demand leading to an ED visit",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Functioning of healthcare professionals",
+      "target": "Acute event",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Functioning of healthcare professionals",
+      "target": "Frailty",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Functioning of healthcare professionals",
+      "target": "Availability of alternatives for ED",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Functioning of healthcare professionals",
+      "target": "Knowledge",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Acute care demand leading to an ED visit",
+      "target": "Time",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Acute care demand leading to an ED visit",
+      "target": "Capacity",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Incorrect use of medication",
+      "target": "Acute event",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Health literacy",
+      "target": "Frailty",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Health literacy",
+      "target": "Incorrect use of medication",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Healthcare avoidance",
+      "target": "Frailty",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Healthcare avoidance",
+      "target": "Multi-morbidity",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Cognitive disorder",
+      "target": "Frailty",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Cognitive disorder",
+      "target": "Health literacy",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Cognitive disorder",
+      "target": "Healthy lifestyle",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Cognitive disorder",
+      "target": "Therapy compliance",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Multi-morbidity",
+      "target": "Frailty",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Informal care",
+      "target": "Frailty",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Informal care",
+      "target": "Healthcare avoidance",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Informal care",
+      "target": "Therapy compliance",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Financial barriers",
+      "target": "Availability of alternatives for ED",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Financial barriers",
+      "target": "Capacity",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Financial barriers",
+      "target": "24/7-care mentality",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "24/7-care mentality",
+      "target": "Availability of alternatives for ED",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "24/7-care mentality",
+      "target": "Personnel",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Capacity",
+      "target": "Availability of alternatives for ED",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Diagnostic resources",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Time",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Time",
+      "target": "Proactive attitude",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Accessibility of information",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Accessibility of information",
+      "target": "Time",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Knowledge",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Knowledge",
+      "target": "Proactive attitude",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Proactive attitude",
+      "target": "Functioning of healthcare professionals",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Proactive attitude",
+      "target": "Knowledge",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Language and cultural barriers",
+      "target": "Health literacy",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Education level",
+      "target": "Health literacy",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Mental disorder",
+      "target": "Health literacy",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Mental disorder",
+      "target": "Healthcare avoidance",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Financial resources",
+      "target": "Health literacy",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Financial resources",
+      "target": "Healthcare avoidance",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Feelings of fear and shame",
+      "target": "Healthcare avoidance",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Chronic addiction",
+      "target": "Health literacy",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Chronic addiction",
+      "target": "Healthcare avoidance",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Need for autonomy",
+      "target": "Healthcare avoidance",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Healthy lifestyle",
+      "target": "Cognitive disorder",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Healthy lifestyle",
+      "target": "Multi-morbidity",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Therapy compliance",
+      "target": "Multi-morbidity",
+      "polarity": "-",
+      "evidence": null
+    },
+    {
+      "source": "Size of social network",
+      "target": "Informal care",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Willingness of social network",
+      "target": "Informal care",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Organizational structure",
+      "target": "24/7-care mentality",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Personnel",
+      "target": "Capacity",
+      "polarity": "+",
+      "evidence": null
+    },
+    {
+      "source": "Equipment",
+      "target": "Capacity",
+      "polarity": "+",
+      "evidence": null
+    }
+  ],
+  "corrections": [
+    {
+      "action": "rename",
+      "from": "Incorrect medication use",
+      "to": "Incorrect use of medication",
+      "reason": "Name variant of a defined variable."
+    },
+    {
+      "action": "rename",
+      "from": "Multimorbidity",
+      "to": "Multi-morbidity",
+      "reason": "Name variant of a defined variable."
+    },
+    {
+      "action": "drop_variable",
+      "label": "Care avoidance behavior",
+      "reason": "Defined in the transcription but in no link and not in Fig. 1; Fig. 1 has 33 variables."
+    },
+    {
+      "action": "flip_sign",
+      "source": "Frailty",
+      "target": "Acute event",
+      "from": "-",
+      "polarity": "+",
+      "reason": "Text: 'A rise of frailty had ... an increasing effect on acute event'; loop R1 is reinforcing.",
+      "evidence": "Smeekes et al. 2023, Results (factor interactions); Fig. 1",
+      "confidence": "text+figure"
+    },
+    {
+      "action": "flip_sign",
+      "source": "Frailty",
+      "target": "Functioning of healthcare professionals",
+      "from": "+",
+      "polarity": "-",
+      "reason": "Text: 'a decreasing effect on functioning of the healthcare professional'.",
+      "evidence": "Smeekes et al. 2023, Results (factor interactions); Fig. 1",
+      "confidence": "text+figure"
+    },
+    {
+      "action": "flip_sign",
+      "source": "Frailty",
+      "target": "Incorrect use of medication",
+      "from": "-",
+      "polarity": "+",
+      "reason": "Fig. 1 shows '+'; loop R5 (Frailty -> Incorrect use of medication -> Acute event -> Frailty) is reinforcing.",
+      "evidence": "Smeekes et al. 2023, Fig. 1",
+      "confidence": "figure"
+    },
+    {
+      "action": "flip_sign",
+      "source": "Health literacy",
+      "target": "Frailty",
+      "from": "+",
+      "polarity": "-",
+      "reason": "Fig. 1 shows '-'.",
+      "evidence": "Smeekes et al. 2023, Fig. 1",
+      "confidence": "figure"
+    }
+  ]
+}

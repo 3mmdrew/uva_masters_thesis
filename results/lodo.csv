@@ -1,0 +1,4 @@
+test_document,k_u,conf,blocks_stopping,blocks,n_stop_q50,decision_error_max,floor_error_max
+depressive_symptoms,3,0.95,4,6,63.125,0.0015399637422807964,0.0014492753623188406
+emergency_department,3,0.95,5,6,10.0,0.0013586199032550104,0.0005555555555555556
+social_norms,3,0.95,5,6,10.0,0.0013607553695014994,0.0019230769230769232

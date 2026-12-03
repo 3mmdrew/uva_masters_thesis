@@ -1,0 +1,5 @@
+label_a,label_b,distance,decision
+group-level bmi,group-level normal bmi,0.056063830852508545,1
+bmi,individual bmi,0.09618544578552246,1
+body weight perception,individual body weight perception,0.03185844421386719,1
+impact healthy bmi on individual ideal bmi,impact of healthy bmi on individual ideal bmi,0.018085598945617676,1

@@ -1,0 +1,101 @@
+label_a,label_b,distance,decision
+healthcare professional,healthcare professional functioning,0.19552940130233765,0
+healthcare professional,healthcare professional shortage,0.20748668909072876,0
+social relationship,weak social relationship,0.21952736377716064,0
+functioning of the healthcare professional,healthcare professional,0.22069525718688965,0
+functioning of the healthcare professional,healthcare professional quality of care,0.22786450386047363,0
+healthcare professional functioning,healthcare professional quality of care,0.22830140590667725,0
+cognitive disorder,mental disorder,0.24020957946777344,0
+healthcare professional,healthcare professional quality of care,0.2442837357521057,0
+healthcare professional,healthcare professional schooling,0.26140642166137695,0
+healthcare professional,healthcare professional s schooling,0.2698918581008911,0
+healthcare professional schooling,healthcare professional shortage,0.27316391468048096,0
+healthcare professional functioning,healthcare professional shortage,0.27623462677001953,0
+healthcare professional s schooling,healthcare professional shortage,0.2794789671897888,0
+functioning of the healthcare professional,healthcare professional shortage,0.2979273200035095,0
+organizational factor,organizational structure,0.3077734112739563,0
+healthcare professional quality of care,healthcare professional shortage,0.32304954528808594,0
+human factor,organizational factor,0.3362143039703369,0
+healthcare professional functioning,healthcare professional schooling,0.33802974224090576,0
+healthcare professional functioning,healthcare professional s schooling,0.34918344020843506,0
+functioning of the healthcare professional,healthcare professional s schooling,0.3659210801124573,0
+size of social network,willingness of social network,0.3689405918121338,0
+frailty,frailty s resultant factor,0.36983323097229004,0
+functioning of the healthcare professional,healthcare professional schooling,0.37129855155944824,0
+healthcare professional quality of care,healthcare professional schooling,0.37240123748779297,0
+availability and accessibility of gp out-of-hours service,availability and accessibility of gps,0.3797602653503418,0
+healthcare professional quality of care,healthcare professional s schooling,0.38323575258255005,0
+inability of the healthcare system to have short-term follow-up diagnostic,misdiagnosis by the consulted physician,0.38826215267181396,0
+ability to navigate within the healthcare system,healthcare system,0.39173269271850586,0
+older person,older persons ed visit,0.41959118843078613,0
+financial barrier,financial resource,0.4214785099029541,0
+healthcare professional shortage,shortage of homecare personnel,0.4231087565422058,0
+older persons ed visit,recovery after an ed visit,0.42901408672332764,0
+geriatric condition,older person,0.43305909633636475,0
+shortage of homecare personnel,unavailability of timely home care,0.4335924983024597,0
+healthcare professional,healthcare system,0.435971736907959,0
+complexity of healthcare structure,organizational structure,0.4565781354904175,0
+24 7 care mentality,informal care,0.4568406343460083,0
+complexity of healthcare structure,healthcare system,0.4626208543777466,0
+geriatric condition,older persons ed visit,0.46693599224090576,0
+loneliness,social relationship,0.4770529270172119,0
+availability and accessibility of community bed,nursing home bed,0.47839057445526123,0
+informal care,unavailability of timely home care,0.4823986291885376,0
+healthcare system,inability of the healthcare system to have short-term follow-up diagnostic,0.4828439950942993,0
+access to primary care,feeling that their general practitioner could not answer their care demand,0.48635977506637573,0
+access to primary care,informal care,0.4875861406326294,0
+ability to navigate within the healthcare system,functioning of the healthcare professional,0.48883211612701416,0
+social relationship,willingness of social network,0.48956209421157837,0
+healthcare professional s schooling,healthcare system,0.49067050218582153,0
+ability to navigate within the healthcare system,healthcare professional functioning,0.4907758831977844,0
+health literacy,healthcare professional schooling,0.49392080307006836,0
+ability to interpret symptom,misdiagnosis by the consulted physician,0.4951898455619812,0
+acute care demand,acute event,0.49547815322875977,0
+healthcare professional shortage,healthcare system,0.4973222017288208,0
+feeling that their general practitioner could not answer their care demand,healthcare professional quality of care,0.5049861669540405,0
+healthcare professional functioning,healthcare system,0.5062999129295349,0
+feeling that their general practitioner could not answer their care demand,functioning of the healthcare professional,0.5068843960762024,0
+loneliness,weak social relationship,0.5088502168655396,0
+disease-related factor,human factor,0.5097770690917969,0
+equipment,personnel,0.5114122629165649,0
+healthcare professional quality of care,healthcare system,0.5114536285400391,0
+access to primary care,healthcare professional quality of care,0.5120359063148499,0
+functioning of the healthcare professional,misdiagnosis by the consulted physician,0.512148380279541,0
+feeling that their general practitioner could not answer their care demand,healthcare professional shortage,0.5124454498291016,0
+feeling that their general practitioner could not answer their care demand,healthcare professional functioning,0.5130573511123657,0
+weak social relationship,willingness of social network,0.513231635093689,0
+health literacy,healthcare professional s schooling,0.514174222946167,0
+ability to navigate within the healthcare system,inability of the healthcare system to have short-term follow-up diagnostic,0.5164276361465454,0
+acute care demand,feeling that their general practitioner could not answer their care demand,0.5171176195144653,0
+access to primary care,shortage of homecare personnel,0.5182552337646484,0
+accessibility of information,availability and accessibility of gps,0.5184341073036194,0
+functioning of the healthcare professional,healthcare system,0.5190932154655457,0
+multi-morbidity,single disease,0.5212371349334717,0
+complexity of healthcare structure,healthcare professional quality of care,0.5221970081329346,0
+disease-related factor,single disease,0.523618221282959,0
+ability to interpret symptom,inability of the healthcare system to have short-term follow-up diagnostic,0.5258290767669678,0
+availability of alternatives for the ed,recovery after an ed visit,0.5270805954933167,0
+inability of the healthcare system to have short-term follow-up diagnostic,waiting times for out-patient-clinic,0.527118444442749,0
+availability of ed alternative,recovery after an ed visit,0.5279988050460815,0
+health literacy,healthy lifestyle,0.5292132496833801,0
+access to primary care,healthcare professional,0.5298142433166504,0
+healthcare professional schooling,healthcare system,0.5328097939491272,0
+healthcare professional functioning,inability of the healthcare system to have short-term follow-up diagnostic,0.5359562039375305,0
+24 7 care mentality,unavailability of timely home care,0.5372406244277954,0
+ability to navigate within the healthcare system,access to primary care,0.5378562211990356,0
+ability to navigate within the healthcare system,healthcare professional,0.5381143093109131,0
+functioning of the healthcare professional,inability of the healthcare system to have short-term follow-up diagnostic,0.5382581949234009,0
+diagnostic resource,inability of the healthcare system to have short-term follow-up diagnostic,0.5391718149185181,0
+access to primary care,healthcare professional functioning,0.539434552192688,0
+feeling that their general practitioner could not answer their care demand,healthcare avoidance behavior,0.5401879549026489,0
+healthcare avoidance behavior,inability of the healthcare system to have short-term follow-up diagnostic,0.5413873195648193,0
+loneliness,socio-economic deprivation,0.5434908866882324,0
+availability of ed alternative,older persons ed visit,0.5443747043609619,0
+access to primary care,acute care demand,0.5452955961227417,0
+acute care demand,healthcare professional shortage,0.5457474589347839,0
+incomplete discharge information at the ed,recovery after an ed visit,0.5457602739334106,0
+feeling that their general practitioner could not answer their care demand,misdiagnosis by the consulted physician,0.546505868434906,0
+availability of alternatives for the ed,older persons ed visit,0.5477699637413025,0
+functioning of the healthcare professional,healthcare avoidance behavior,0.548687756061554,0
+ability to navigate within the healthcare system,healthcare avoidance behavior,0.5487866401672363,0
+chronic addiction,loneliness,0.5496185421943665,0

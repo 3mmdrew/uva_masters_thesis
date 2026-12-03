@@ -1,0 +1,14 @@
+model,document,change,source,target,polarity,alias_endpoint
+llama70b,social_norms,lost,individual ideal bmi,total daily energy intake,+,True
+llama70b,social_norms,lost,total daily energy intake,individual bmi,+,True
+llama70b,social_norms,gained,food intake,individual bmi,+,True
+llama70b,social_norms,gained,individual ideal bmi,food intake,+,True
+llama8b,social_norms,lost,total daily energy intake,total daily energy expenditure,+,True
+qwen14b,social_norms,lost,healthy bmi,individual ideal bmi,+,True
+qwen14b,social_norms,lost,individual ideal bmi,total daily energy intake,+,True
+qwen14b,social_norms,gained,health awareness,individual ideal bmi,+,True
+qwen32b,social_norms,lost,individual ideal bmi,total daily energy intake,+,True
+qwen32b,social_norms,lost,total daily energy intake,individual bmi,+,True
+qwen32b,social_norms,gained,food intake,individual bmi,+,True
+qwen32b,social_norms,gained,individual ideal bmi,food intake,+,True
+qwen7b,social_norms,lost,individual ideal bmi,total daily energy intake,+,True
